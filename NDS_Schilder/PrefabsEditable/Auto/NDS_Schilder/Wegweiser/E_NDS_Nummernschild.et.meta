@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{AD1CA3E8EC2F6E7D}PrefabsEditable/Auto/NDS_Schilder/Wegweiser/E_NDS_Nummernschild.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

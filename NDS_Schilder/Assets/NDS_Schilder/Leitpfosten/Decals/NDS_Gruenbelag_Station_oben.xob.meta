@@ -1,0 +1,46 @@
+MetaFileClass {
+ Name "{DAA17EE3984ED761}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag_Station_oben.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{AA621B9C3D3FCD79}" {
+     SourceMaterial "NDS_Leitpfosten_Gruen"
+     AssignedMaterial "{95383B51396E8D94}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gruen.emat"
+    }
+    MaterialAssignClass "{50B12E9F9F2FF2A6}" {
+     SourceMaterial "NDS_Leitpfosten_Gruen_Tafel"
+     AssignedMaterial "{D46846363365F387}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gruen_Tafel.emat"
+    }
+   }
+   MeshParams {
+    MeshParam NDS_Gruenbelag_Station_oben {
+    }
+   }
+   Common TXOCommonClass "{531324AABE94DA4B}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.3.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{0E42DC7A0D03674A}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6BEFDEA2D078991B}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{3AA34A7268948ADD}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{B11E3994A715D2ED}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{601423E3EAB6EB97}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

@@ -1,0 +1,54 @@
+GenericEntity {
+ ID "A2671C645ACDEF53"
+ components {
+  Hierarchy "{F945E0F3971281F4}" {
+  }
+  MeshObject "{492F7D3E591B1DC9}" {
+   Object "{3864F441CAFA269A}Assets/NDS_Schilder/Leitpfosten/NDS_Leitpfosten.xob"
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 7.7
+  }
+  RigidBody "{22E95F15A4A2A415}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{082F0E2418A18915}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 150
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{5205B9AA8960F6A2}" {
+     m_ModelPrefabs {
+      "{C278C965F823CDC7}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dbr.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 1
+     m_eMaterialSoundType PLASTIC_SOLID
+    }
+    SCR_ParticleSpawnable "{7FD7DF03EF629AEE}" {
+     m_vOffsetPosition 0 0.5 0
+     m_Particle "{8887E6197E822945}Particles/Props/Dest_Prop_Plastic_Small.ptc"
+    }
+   }
+   m_bDeleteAfterFinalPhase 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{474FADCF355D0C00}" {
+     m_fPhaseHealth 1000
+     m_PhaseModel "{8CEB3CEEF8169C6D}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dst.xob"
+     m_bUseMaterialsFromParent 1
+    }
+   }
+   m_eMaterialSoundType BREAK_PLASTIC
+  }
+  RplComponent "{7025B652AEA4425A}" {
+  }
+ }
+ Flags 0x403 0
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0E1F9F4FB55CD620}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gelb_Gebraucht.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

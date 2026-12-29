@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0C1B763DAFC8B7A7}PrefabsEditable/Auto/NDS_Schilder/Leitpfosten/E_NDS_Leitpfosten_Neu_Wildwarner.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

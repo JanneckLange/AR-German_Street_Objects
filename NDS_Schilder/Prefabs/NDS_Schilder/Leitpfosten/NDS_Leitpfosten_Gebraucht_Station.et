@@ -1,0 +1,148 @@
+GenericEntity {
+ ID "D81B5262BAF06232"
+ components {
+  Hierarchy "{EEC0E75CC29050D6}" {
+  }
+  MeshObject "{96DA06B85D2809DE}" {
+   Object "{3864F441CAFA269A}Assets/NDS_Schilder/Leitpfosten/NDS_Leitpfosten.xob"
+   Materials {
+    MaterialAssignClass "{38C1EB3B05AB33B1}" {
+     SourceMaterial "NDS_Leitpfosten_Neu"
+     AssignedMaterial "{B177C86A59DE6CEF}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gebraucht.emat"
+    }
+   }
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 7.7
+  }
+  RigidBody "{D0B661FD1DAF1E66}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{5AC67913397EE6AE}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 150
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{249CA9A1630D83E1}" {
+     m_ModelPrefabs {
+      "{C278C965F823CDC7}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dbr.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 1
+     m_eMaterialSoundType PLASTIC_SOLID
+    }
+    SCR_ParticleSpawnable "{673335B67596277C}" {
+     m_vOffsetPosition 0 0.5 0
+     m_Particle "{8887E6197E822945}Particles/Props/Dest_Prop_Plastic_Small.ptc"
+    }
+   }
+   m_bDeleteAfterFinalPhase 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{845134A68141959B}" {
+     m_fPhaseHealth 1000
+     m_PhaseModel "{8A1B2CBE1CC2CD91}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dst_Gruen.xob"
+     m_bUseMaterialsFromParent 1
+    }
+   }
+   m_eMaterialSoundType BREAK_PLASTIC
+  }
+  RplComponent "{D7C85AEE79F4B1B8}" {
+  }
+  NDS_StationszeichenComponent "{CAE459CB1E7F797A}" {
+   m_sKlasse "L"
+   m_sNummer "999"
+   m_Grund 0.68 0.67 0.645 1
+  }
+ }
+ Flags 0x403 0
+ {
+  GenericEntity {
+   ID "CBF01D1D59B38C53"
+   components {
+    Hierarchy "{F969442FCE2CA222}" {
+    }
+    MeshObject "{A84D674AE1B2ED32}" {
+     Object "{8B4DD0845E667183}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag_Station.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 11.4
+    }
+    NDS_AnhaftungComponent "{76055A1777262DAE}" {
+     m_sBruchmodell "{DAA17EE3984ED761}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag_Station_oben.xob"
+    }
+   }
+   coords 0 0 0
+  }
+  GenericEntity {
+   ID "989740B0EB52DFAF"
+   components {
+    Hierarchy "{E4759E097AC28A65}" {
+    }
+    MeshObject "{A2939483CF066E74}" {
+     Object "{20301A0F562B8A85}Assets/NDS_Schilder/Leitpfosten/NDS_Stationstafeln.xob"
+     Materials {
+      MaterialAssignClass "{98B874553CD6D760}" {
+       SourceMaterial "NDS_Leitpfosten_Neu"
+       AssignedMaterial "{B177C86A59DE6CEF}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gebraucht.emat"
+      }
+     }
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 12
+    }
+    NDS_AnhaftungComponent "{90BDF88AF33B1E06}" {
+    }
+   }
+   coords 0 0 0
+  }
+  GenericEntity {
+   ID "36442CC06FEF2355"
+   components {
+    Hierarchy "{9632CF34ED65CC2C}" {
+    }
+    MeshObject "{AF601AFEA5C40F92}" {
+     Object "{732453E20314B503}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_90x140.xob"
+     PixelSizeScale 12
+    }
+    NDS_SchildFlaecheComponent "{5ADD4829BE9B4B7E}" {
+     m_iFlaeche 0
+     m_fBreite 118.42
+     m_fHoehe 140
+     m_fSichtweite 20
+     m_fAufloesung 2
+    }
+   }
+   coords -0.00154 0.884 0.04094
+   angleY 15.569
+  }
+  GenericEntity {
+   ID "32E42260F67A6FFE"
+   components {
+    Hierarchy "{B46FFDE473E8C254}" {
+    }
+    MeshObject "{996FA97B35893986}" {
+     Object "{732453E20314B503}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_90x140.xob"
+     PixelSizeScale 12
+    }
+    NDS_SchildFlaecheComponent "{5D953ACEF5271909}" {
+     m_iFlaeche 1
+     m_fBreite 118.42
+     m_fHoehe 140
+     m_fSichtweite 20
+     m_fAufloesung 2
+    }
+   }
+   coords -0.00154 0.884 -0.04094
+   angleY 164.431
+  }
+ }
+}

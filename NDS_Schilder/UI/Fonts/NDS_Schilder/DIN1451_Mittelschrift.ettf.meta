@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{071B8E3B1915B254}UI/Fonts/NDS_Schilder/DIN1451_Mittelschrift.ettf"
+ Configurations {
+  TTFResourceClass PC {
+  }
+  TTFResourceClass XBOX_ONE : PC {
+  }
+  TTFResourceClass XBOX_SERIES : PC {
+  }
+  TTFResourceClass PS4 : PC {
+  }
+  TTFResourceClass PS5 : PC {
+  }
+  TTFResourceClass HEADLESS : PC {
+  }
+ }
+}

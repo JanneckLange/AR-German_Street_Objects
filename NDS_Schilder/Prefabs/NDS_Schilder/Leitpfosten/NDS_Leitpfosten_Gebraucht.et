@@ -1,0 +1,80 @@
+GenericEntity {
+ ID "347FC023E96D9A19"
+ components {
+  Hierarchy "{16F76A216A42EF56}" {
+  }
+  MeshObject "{43BB5F5485D86CF1}" {
+   Object "{3864F441CAFA269A}Assets/NDS_Schilder/Leitpfosten/NDS_Leitpfosten.xob"
+   Materials {
+    MaterialAssignClass "{A4989F16D403DF1C}" {
+     SourceMaterial "NDS_Leitpfosten_Neu"
+     AssignedMaterial "{B177C86A59DE6CEF}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gebraucht.emat"
+    }
+   }
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 7.7
+  }
+  RigidBody "{59F7E5EDCAC81771}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{0326426CEA7301C9}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 150
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{35FE6DCF095B1B7B}" {
+     m_ModelPrefabs {
+      "{C278C965F823CDC7}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dbr.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 1
+     m_eMaterialSoundType PLASTIC_SOLID
+    }
+    SCR_ParticleSpawnable "{14ED474714775174}" {
+     m_vOffsetPosition 0 0.5 0
+     m_Particle "{8887E6197E822945}Particles/Props/Dest_Prop_Plastic_Small.ptc"
+    }
+   }
+   m_bDeleteAfterFinalPhase 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{79CCE2E74BCA52DA}" {
+     m_fPhaseHealth 1000
+     m_PhaseModel "{8A1B2CBE1CC2CD91}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dst_Gruen.xob"
+     m_bUseMaterialsFromParent 1
+    }
+   }
+   m_eMaterialSoundType BREAK_PLASTIC
+  }
+  RplComponent "{922A2F19E279421B}" {
+  }
+ }
+ Flags 0x403 0
+ {
+  GenericEntity {
+   ID "986D7D1C55DA2143"
+   components {
+    Hierarchy "{09F59A69F005838B}" {
+    }
+    MeshObject "{2FEF34ED50B36476}" {
+     Object "{A665DC64793A605F}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 11.4
+    }
+    NDS_AnhaftungComponent "{53D48088A5A21EA4}" {
+     m_sBruchmodell "{E06B12C5DA09BF98}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag_oben.xob"
+    }
+   }
+   coords 0 0 0
+  }
+ }
+}

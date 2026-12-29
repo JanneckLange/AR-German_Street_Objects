@@ -1,0 +1,93 @@
+GenericEntity {
+ ID "4762E178D66851C0"
+ components {
+  Hierarchy "{3DAE24FD230CEEDC}" {
+  }
+  MeshObject "{475F82DA1179E413}" {
+   Object "{860B7158695FBA33}Assets/NDS_Schilder/Ortstafel/NDS_Ortstafel_Rohrrahmen.xob"
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 4.6
+  }
+  RigidBody "{BA511D8F55248F03}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{C176ECD1F51FFD22}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 200
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{EF4E7143392161F1}" {
+     m_ModelPrefabs {
+      "{312B5C5654F0A7AA}Assets/NDS_Schilder/Ortstafel/Dst/NDS_Ortstafel_Rohrrahmen_dbr.xob"
+     }
+     m_fMass 18
+     m_eMaterialSoundType METAL_POLE
+    }
+    SCR_ParticleSpawnable "{051D734327E4A09D}" {
+     m_vOffsetPosition 0 1 0
+     m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+    }
+   }
+   m_bDeleteAfterFinalPhase 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{EED2DBBF89E3F120}" {
+     m_fPhaseHealth 1000
+     m_PhaseModel "{8081D4EDFC8B74AF}Assets/NDS_Schilder/Ortstafel/Dst/NDS_Ortstafel_Rohrrahmen_dst.xob"
+    }
+   }
+   m_eMaterialSoundType BREAK_METAL_POLE
+  }
+  RplComponent "{21B9C3EE40B3CD1B}" {
+  }
+  NDS_OrtstafelComponent "{F407CEEFC7D760A1}" {
+  }
+ }
+ Flags 0x403 0
+ {
+  GenericEntity {
+   ID "C0EF453D4C20667B"
+   components {
+    Hierarchy "{62931C209D28D65E}" {
+    }
+    MeshObject "{78D664B146F7FFF8}" {
+     Object "{DC6CCAEC575FEA0F}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_900x600.xob"
+     PixelSizeScale 11.1
+    }
+    NDS_SchildFlaecheComponent "{BFCB001451F6733F}" {
+     m_iFlaeche 0
+     m_fBreite 900
+     m_fHoehe 600
+     m_fSichtweite 120
+    }
+   }
+   coords 0 1.3 0.0068
+  }
+  GenericEntity {
+   ID "97AC764E3AFA496A"
+   components {
+    Hierarchy "{8A7FE7273B791E35}" {
+    }
+    MeshObject "{C1E4C34DD5539130}" {
+     Object "{DC6CCAEC575FEA0F}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_900x600.xob"
+     PixelSizeScale 11.1
+    }
+    NDS_SchildFlaecheComponent "{03FC09C221F3A3DD}" {
+     m_iFlaeche 1
+     m_fBreite 900
+     m_fHoehe 600
+     m_fSichtweite 120
+    }
+   }
+   coords 0 1.3 0.0014
+   angleY 180
+  }
+ }
+}

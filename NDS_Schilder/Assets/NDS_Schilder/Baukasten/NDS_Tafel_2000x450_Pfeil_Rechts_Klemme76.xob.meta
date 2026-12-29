@@ -1,0 +1,64 @@
+MetaFileClass {
+ Name "{E544EC88B6212445}Assets/NDS_Schilder/Baukasten/NDS_Tafel_2000x450_Pfeil_Rechts_Klemme76.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{A35F29B080FB4383}" {
+     SourceMaterial "NDS_Aluminium"
+     AssignedMaterial "{898278EE2612131D}Assets/NDS_Schilder/_Gemeinsam/NDS_Aluminium.emat"
+    }
+    MaterialAssignClass "{0253E21C0ED8C205}" {
+     SourceMaterial "NDS_Folie_Gelb"
+     AssignedMaterial "{2875DE2A9E466744}Assets/NDS_Schilder/_Gemeinsam/NDS_Folie_Gelb.emat"
+    }
+   }
+   MeshParams {
+    MeshParam NDS_Tafel_2000x450_Pfeil_Rechts_Klemme76 {
+    }
+   }
+   GeometryParams {
+    GeometryParam UBX_NDS_Tafel_2000x450_Pfeil_Rechts_Klemme76_01 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{B701566F3B8A0DF6}Common/Materials/Game/metal_sheet.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_NDS_Tafel_2000x450_Pfeil_Rechts_Klemme76_02 {
+     LayerPreset "Debris"
+     SurfaceProperties {
+      "{B701566F3B8A0DF6}Common/Materials/Game/metal_sheet.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{DD42CA0A179E6AB8}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.3.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{B13C45948D033204}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{5A14766D53871458}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{3B3133978AB3E46F}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{444E19AD8191A495}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{2D6BE09D70CC243B}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

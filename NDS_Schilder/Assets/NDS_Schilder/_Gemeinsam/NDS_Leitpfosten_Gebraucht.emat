@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{32F3D7D4B4C1A697}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gebraucht_BCR.edds"
+ NMOMap "{15437D513E77850D}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_NMO.edds"
+}

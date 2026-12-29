@@ -1,0 +1,190 @@
+GenericEntity {
+ ID "CF5CECE639B0237D"
+ components {
+  Hierarchy "{3BF444AC44CE1B64}" {
+  }
+  NDS_VerbundComponent "{242BB4234FCB8F55}" {
+  }
+ }
+ {
+  GenericEntity {
+   ID "B658DAF13C5BEB0C"
+   components {
+    Hierarchy "{CC4A067F06A98CBE}" {
+    }
+    MeshObject "{B90A8D5C210980FB}" {
+     Object "{C0794E6D22CD9E60}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_3500.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 3.4
+    }
+    RigidBody "{B7B7B5D6E33B4118}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{9D345D6F97C18AF6}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{E44E3501506CF7CC}" {
+       m_ModelPrefabs {
+        "{B561491C8DD3ECB3}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_3500_dbr.xob"
+       }
+       m_fMass 9
+       m_eMaterialSoundType METAL_POLE
+      }
+      SCR_ParticleSpawnable "{0F88AB8796F51E12}" {
+       m_vOffsetPosition 0 1.1 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_bDeleteAfterFinalPhase 0
+     m_aDamagePhases {
+      SCR_DamagePhaseData "{243B64DB673FA0EB}" {
+       m_fPhaseHealth 1000
+       m_PhaseModel "{19C43999CD76BA28}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_3500_dst.xob"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL_POLE
+    }
+    RplComponent "{48D0083C5D3FD38F}" {
+    }
+   }
+   coords 0.45 -0.1 0
+   Flags 0x403 0
+  }
+  GenericEntity {
+   ID "DCECB5CD805E9F1C"
+   components {
+    Hierarchy "{96A85DFA6A0B3BD8}" {
+    }
+    MeshObject "{29A9AFDD926AE8F3}" {
+     Object "{C0794E6D22CD9E60}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_3500.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 3.4
+    }
+    RigidBody "{0E9959417D3D1C4B}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{ADD2530CE2C07435}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{1CC68BF879239872}" {
+       m_ModelPrefabs {
+        "{B561491C8DD3ECB3}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_3500_dbr.xob"
+       }
+       m_fMass 9
+       m_eMaterialSoundType METAL_POLE
+      }
+      SCR_ParticleSpawnable "{F1A05136C687FF6A}" {
+       m_vOffsetPosition 0 1.1 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_bDeleteAfterFinalPhase 0
+     m_aDamagePhases {
+      SCR_DamagePhaseData "{93BD029E08B00F54}" {
+       m_fPhaseHealth 1000
+       m_PhaseModel "{19C43999CD76BA28}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_3500_dst.xob"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL_POLE
+    }
+    RplComponent "{8C4692A70ECC7475}" {
+    }
+   }
+   coords -0.45 -0.1 0
+   Flags 0x403 0
+  }
+  GenericEntity {
+   ID "036240C85C80A9E3"
+   components {
+    Hierarchy "{87726E9BA1F80345}" {
+    }
+    MeshObject "{D2B5F90934F0A0FB}" {
+     Object "{86464205B24D50A2}Assets/NDS_Schilder/Baukasten/NDS_Tafel_2000x450_Pfeil_Links_Klemme76.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 6
+    }
+    RigidBody "{3DBC425D8B3D9A3F}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{E3792B1CDE8EC18E}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{1508492694424005}" {
+       m_ModelPrefabs {
+        "{86464205B24D50A2}Assets/NDS_Schilder/Baukasten/NDS_Tafel_2000x450_Pfeil_Links_Klemme76.xob"
+       }
+       m_fMass 10.8
+       m_eMaterialSoundType METAL_LIGHT
+      }
+      SCR_ParticleSpawnable "{9341ED34E3D651BB}" {
+       m_vOffsetPosition 0 0 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL
+    }
+    RplComponent "{1C28E672C1395AAD}" {
+    }
+    NDS_PfeilwegweiserComponent "{AE856632D9B250D2}" {
+     m_sZiel "Nachbarort"
+     m_fEntfernung 4
+     m_sNummer ""
+     m_bRechts 0
+     m_fBreite 2000
+    }
+   }
+   coords 0.15 2.225 -0
+   Flags 0x403 0
+   {
+    GenericEntity {
+     ID "0E5A0882FA52D179"
+     components {
+      Hierarchy "{08055F962D5E7D8B}" {
+      }
+      MeshObject "{2FD2AA09102E6EFB}" {
+       Object "{2F3EB97D6530A856}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_2000x450_PfeilL.xob"
+       PixelSizeScale 6.1
+      }
+      NDS_SchildFlaecheComponent "{F844B8DC2C07851E}" {
+       m_iFlaeche 0
+       m_fBreite 2000
+       m_fHoehe 450
+       m_fSichtweite 150
+      }
+     }
+     coords 0 0 0.0748
+    }
+   }
+  }
+ }
+}

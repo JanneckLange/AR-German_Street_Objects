@@ -1,0 +1,60 @@
+MetaFileClass {
+ Name "{8081D4EDFC8B74AF}Assets/NDS_Schilder/Ortstafel/Dst/NDS_Ortstafel_Rohrrahmen_dst.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{7C2D509726786CBE}" {
+     SourceMaterial "NDS_Verzinkt"
+     AssignedMaterial "{DB2F6BEE878D87EE}Assets/NDS_Schilder/_Gemeinsam/NDS_Verzinkt.emat"
+    }
+   }
+   MeshParams {
+    MeshParam NDS_Ortstafel_Rohrrahmen_dst {
+    }
+   }
+   GeometryParams {
+    GeometryParam UBX_NDS_Ortstafel_Rohrrahmen_dst_01 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_NDS_Ortstafel_Rohrrahmen_dst_02 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{AE17354D719AAA74}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.3.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{E6C9F3586B617A7A}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{9DE209D47405B8F1}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{E41F82BDB9FE355C}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{307E66595B9B09DA}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{CE0EE6C4D8F42057}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

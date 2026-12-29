@@ -1,0 +1,56 @@
+MetaFileClass {
+ Name "{988A86F752B25316}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_60_3500.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{20D13E32A12DA29F}" {
+     SourceMaterial "NDS_Verzinkt"
+     AssignedMaterial "{DB2F6BEE878D87EE}Assets/NDS_Schilder/_Gemeinsam/NDS_Verzinkt.emat"
+    }
+    MaterialAssignClass "{B43CF95EAB380E84}" {
+     SourceMaterial "NDS_Kunststoff_Schwarz"
+     AssignedMaterial "{7AA13BC20CCCC0B7}Assets/NDS_Schilder/_Gemeinsam/NDS_Kunststoff_Schwarz.emat"
+    }
+   }
+   MeshParams {
+    MeshParam NDS_Pfosten_60_3500 {
+    }
+   }
+   GeometryParams {
+    GeometryParam UBX_NDS_Pfosten_60_3500_01 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{BF8F288561FD910F}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.3.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{D9ACBF756B77DF47}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{F6A7D00ADCF72A79}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{546C4E371FCEF03D}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{69302DFA662EC662}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{382D9EF37787B548}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

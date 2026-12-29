@@ -1,0 +1,17 @@
+TextWidgetClass {
+ Name "Zeile"
+ Slot FrameWidgetSlot "{4E44530000000221}" {
+  SizeX 400
+  OffsetRight -400
+  SizeY 100
+  OffsetBottom -100
+ }
+ Text "Text"
+ "Font Size" 64
+ "Min Font Size" 16
+ "Horizontal Alignment" Right
+ "Vertical Alignment" Center
+ FontProperties FontProperties "{4E44530000000222}" {
+  Font "{071B8E3B1915B254}UI/Fonts/NDS_Schilder/DIN1451_Mittelschrift.ettf"
+ }
+}

@@ -1,0 +1,40 @@
+GenericEntity : "{06CCE1F079865E7D}Prefabs/NDS_Schilder/Leitpfosten/NDS_Leitpfosten_Neu_Wildwarner.et" {
+ ID "F26E3B495F32BEE5"
+ components {
+  SCR_EditableEntityComponent "{81AF16E84955D5E2}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{DD4A7BAEA98B18DF}" {
+    Name "#NDS-EditableEntity_Leitpfosten_Neu_Wildwarner_Name"
+    m_Image "{C4C5BF856E42B9E5}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Leitpfosten_Neu_Wildwarner.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{D3D855887D06A263}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{140346812DBBCEA0}" {
+     m_iParentID -1
+     m_Mesh "{3864F441CAFA269A}Assets/NDS_Schilder/Leitpfosten/NDS_Leitpfosten.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{8282246733F60762}" {
+     m_iParentID 0
+     m_Mesh "{62AD03CAF559E8DC}Assets/NDS_Schilder/Baukasten/NDS_Wildwarner.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition -0.06 0.695 0
+     m_vAngles 0 0 0
+    }
+   }
+  }
+ }
+}

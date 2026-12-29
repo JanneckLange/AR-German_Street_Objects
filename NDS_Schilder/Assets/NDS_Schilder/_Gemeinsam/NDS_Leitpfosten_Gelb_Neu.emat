@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 1.07527 0.505747 0.025974 1
+ BCRMap "{2F975C23D702909D}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Neu_BCR.edds"
+ NMOMap "{15437D513E77850D}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_NMO.edds"
+}

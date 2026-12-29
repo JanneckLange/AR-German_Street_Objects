@@ -1,0 +1,68 @@
+GenericEntity : "{6F714D38E9CA577D}Prefabs/NDS_Schilder/Wegweiser/NDS_Pfeilwegweiser_Doppelt.et" {
+ ID "55CC0409E3346839"
+ components {
+  SCR_EditableEntityComponent "{A486FC882D96EE00}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{2F6E898C91E4FEC6}" {
+    Name "#NDS-EditableEntity_Pfeilwegweiser_Doppelt_Name"
+    m_Image "{06C7773692837004}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Pfeilwegweiser_Doppelt.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{98DF9825D6DA04BB}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{200CED2918CFBE90}" {
+     m_iParentID -1
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{202831668CECCB84}" {
+     m_iParentID 0
+     m_Mesh "{C0794E6D22CD9E60}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0.45 -0.1 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{BAAB344BAAAAAD61}" {
+     m_iParentID 0
+     m_Mesh "{C0794E6D22CD9E60}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition -0.45 -0.1 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{134FEE24F38153D0}" {
+     m_iParentID 0
+     m_Mesh "{198F3BFF2C924CCD}Assets/NDS_Schilder/Baukasten/NDS_Tafel_2500x450_Pfeil_Rechts_Klemme76.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition -0.15 2.225 -0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{F92309D85722CFC8}" {
+     m_iParentID 0
+     m_Mesh "{86464205B24D50A2}Assets/NDS_Schilder/Baukasten/NDS_Tafel_2000x450_Pfeil_Links_Klemme76.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0.15 1.725 -0
+     m_vAngles 0 0 0
+    }
+   }
+  }
+  RplComponent "{E3B5EB421A379B70}" {
+  }
+ }
+}

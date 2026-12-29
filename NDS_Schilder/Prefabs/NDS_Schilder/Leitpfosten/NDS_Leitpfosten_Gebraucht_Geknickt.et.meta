@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4AD0654BB27E21FB}Prefabs/NDS_Schilder/Leitpfosten/NDS_Leitpfosten_Gebraucht_Geknickt.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

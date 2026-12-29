@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0B68C9D518455137}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Vorwegweiser.edds"
+ Configurations {
+  PNGResourceClass PC : "{865CD89AB649BDB4}Configs/System/ResourceTypes/PC/TextureEntityPreview.conf" {
+  }
+  PNGResourceClass XBOX_ONE : "{695C2F012C2F4577}Configs/System/ResourceTypes/XBOX_ONE/TextureEntityPreview.conf" {
+  }
+  PNGResourceClass XBOX_SERIES : "{95AF36FCAEB55435}Configs/System/ResourceTypes/XBOX_SERIES/TextureEntityPreview.conf" {
+  }
+  PNGResourceClass PS4 : "{6A6C8AB20CB27BA5}Configs/System/ResourceTypes/PS4/TextureEntityPreview.conf" {
+  }
+  PNGResourceClass PS5 : "{59E8F4BEF772ED8F}Configs/System/ResourceTypes/PS5/TextureEntityPreview.conf" {
+  }
+  PNGResourceClass HEADLESS : "{EFB15B79EE1CA4D1}Configs/System/ResourceTypes/HEADLESS/TextureEntityPreview.conf" {
+  }
+ }
+}

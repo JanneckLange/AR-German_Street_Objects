@@ -1,0 +1,88 @@
+MetaFileClass {
+ Name "{860B7158695FBA33}Assets/NDS_Schilder/Ortstafel/NDS_Ortstafel_Rohrrahmen.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{444A8AE3EAE96693}" {
+     SourceMaterial "NDS_Verzinkt"
+     AssignedMaterial "{DB2F6BEE878D87EE}Assets/NDS_Schilder/_Gemeinsam/NDS_Verzinkt.emat"
+    }
+    MaterialAssignClass "{F001F364ED511380}" {
+     SourceMaterial "NDS_Folie_Gelb"
+     AssignedMaterial "{2875DE2A9E466744}Assets/NDS_Schilder/_Gemeinsam/NDS_Folie_Gelb.emat"
+    }
+   }
+   MeshParams {
+    MeshParam NDS_Ortstafel_Rohrrahmen {
+    }
+   }
+   GeometryParams {
+    GeometryParam UBX_NDS_Ortstafel_Rohrrahmen_01 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{B701566F3B8A0DF6}Common/Materials/Game/metal_sheet.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_NDS_Ortstafel_Rohrrahmen_02 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_NDS_Ortstafel_Rohrrahmen_03 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_NDS_Ortstafel_Rohrrahmen_04 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UBX_NDS_Ortstafel_Rohrrahmen_05 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{99298B96A5EB6A8E}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.3.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{19B4949A4903F9B9}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6D2A307F352039D5}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{9AB8D42F4F75CCA5}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{D08058F61974D5E1}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{86101995426F88C7}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

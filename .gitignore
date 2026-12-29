@@ -1,0 +1,4 @@
+# von der Workbench und beim Bauen der Seite erzeugt
+resourceDatabase.rdb
+site/
+.cache/

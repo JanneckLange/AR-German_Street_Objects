@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{50878E2F80E839EF}Prefabs/NDS_Schilder/Wegweiser/NDS_Pfeilwegweiser_Rechts.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,49 @@
+GenericEntity : "{7848F3F56264E2FE}Prefabs/NDS_Schilder/Leitpfosten/NDS_Leitpfosten_Gebraucht_Station.et" {
+ ID "91756194956D7680"
+ components {
+  SCR_EditableEntityComponent "{3AB9A7111199F352}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{D353AA03105486E5}" {
+    Name "#NDS-EditableEntity_Leitpfosten_Gebraucht_Station_Name"
+    m_Image "{49D1026940FB7975}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Leitpfosten_Gebraucht_Station.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{392F14B3DBC40A32}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{9BC1382081152DA2}" {
+     m_iParentID -1
+     m_Mesh "{3864F441CAFA269A}Assets/NDS_Schilder/Leitpfosten/NDS_Leitpfosten.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{601E11D9EA267DE0}" {
+     m_iParentID 0
+     m_Mesh "{8B4DD0845E667183}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag_Station.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{AE4F79E3D9EC2273}" {
+     m_iParentID 0
+     m_Mesh "{20301A0F562B8A85}Assets/NDS_Schilder/Leitpfosten/NDS_Stationstafeln.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+   }
+  }
+ }
+}

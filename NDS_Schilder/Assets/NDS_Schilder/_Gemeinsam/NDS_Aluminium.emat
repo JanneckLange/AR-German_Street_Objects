@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ BCRMap "{CA6C4E03176E9E36}Assets/NDS_Schilder/_Gemeinsam/NDS_Alu_Walzblank_BCR.edds"
+ NMOMap "{ED2FA0CAB95236F5}Assets/NDS_Schilder/_Gemeinsam/NDS_Alu_Walzblank_NMO.edds"
+}

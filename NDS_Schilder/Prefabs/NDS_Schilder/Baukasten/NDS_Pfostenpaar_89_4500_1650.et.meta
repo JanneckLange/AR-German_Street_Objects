@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A6A22AAAAC978AB8}Prefabs/NDS_Schilder/Baukasten/NDS_Pfostenpaar_89_4500_1650.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

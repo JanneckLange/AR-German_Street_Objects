@@ -1,0 +1,75 @@
+GameProject {
+ ID "NDS_Schilder"
+ GUID "FA8FB859F5AA3879"
+ TITLE "NDS Schilder"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   WidgetManagerSettings WidgetManagerSettings "{AC4BE58770485E02}" {
+    StringTables {
+     StringTableDefinition "{28C8BF63294653D9}" {
+      StringTableSource "{1869C3AB8D184509}Language/NDS_Schilder_localization.st"
+      Languages {
+       LanguageDefinition "{AB810B2CDD74E926}" {
+        Code "de_de"
+        StringTableRuntime "{91854944D58B8754}Language/NDS_Schilder_localization.de_de.conf"
+       }
+       LanguageDefinition "{95FDBDE91E6A6CAD}" {
+        Code "en_us"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{C02212EBE02E94C4}" {
+        Code "fr_fr"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{E375128F3D6FBAC5}" {
+        Code "it_it"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{01FFFAC3ECA46902}" {
+        Code "es_es"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{788E4A51CC2E66F0}" {
+        Code "cs_cz"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{FD2E68D3088FFB8E}" {
+        Code "pl_pl"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{5B0A6B4387745F0D}" {
+        Code "ru_ru"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{D328A354AE7337E8}" {
+        Code "ja_jp"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{044D80ACB850E194}" {
+        Code "ko_kr"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{CFAB88C02DAACFEA}" {
+        Code "pt_br"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{0DF22C12BE02AB3C}" {
+        Code "uk_ua"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+       LanguageDefinition "{6491AC9F38AF6D8C}" {
+        Code "zh_cn"
+        StringTableRuntime "{B99AF03D98B7A09D}Language/NDS_Schilder_localization.en_us.conf"
+       }
+      }
+     }
+    }
+   }
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

@@ -1,0 +1,118 @@
+GenericEntity {
+ ID "A6883EA3A538F853"
+ components {
+  Hierarchy "{2D60AB24C72DD48E}" {
+  }
+  MeshObject "{6D12F57634A7B13D}" {
+   Object "{3864F441CAFA269A}Assets/NDS_Schilder/Leitpfosten/NDS_Leitpfosten.xob"
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 7.7
+  }
+  RigidBody "{F7E1CAFEEC3189F5}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{24DAD9FA28F0052A}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 150
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{0DACDD2EDD62738B}" {
+     m_ModelPrefabs {
+      "{C278C965F823CDC7}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dbr.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 1
+     m_eMaterialSoundType PLASTIC_SOLID
+    }
+    SCR_ParticleSpawnable "{A3325A36B7D6941B}" {
+     m_vOffsetPosition 0 0.5 0
+     m_Particle "{8887E6197E822945}Particles/Props/Dest_Prop_Plastic_Small.ptc"
+    }
+   }
+   m_bDeleteAfterFinalPhase 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{664AF8F972534AF5}" {
+     m_fPhaseHealth 1000
+     m_PhaseModel "{8CEB3CEEF8169C6D}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dst.xob"
+     m_bUseMaterialsFromParent 1
+    }
+   }
+   m_eMaterialSoundType BREAK_PLASTIC
+  }
+  RplComponent "{8391034AB3F8C48C}" {
+  }
+  NDS_StationszeichenComponent "{2DD90A4F5322C668}" {
+   m_sKlasse "B"
+   m_sNummer "999"
+   m_Grund 0.76 0.755 0.745 1
+  }
+ }
+ Flags 0x403 0
+ {
+  GenericEntity {
+   ID "FF5E88408A412229"
+   components {
+    Hierarchy "{769F56D57051F710}" {
+    }
+    MeshObject "{4201F16B1DE93C9C}" {
+     Object "{20301A0F562B8A85}Assets/NDS_Schilder/Leitpfosten/NDS_Stationstafeln.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 12
+    }
+    NDS_AnhaftungComponent "{F07EB758766A4A51}" {
+    }
+   }
+   coords 0 0 0
+  }
+  GenericEntity {
+   ID "76F622CD8E05D777"
+   components {
+    Hierarchy "{AA4FA1E79CA99CB8}" {
+    }
+    MeshObject "{3E953886B0B814F4}" {
+     Object "{732453E20314B503}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_90x140.xob"
+     PixelSizeScale 12
+    }
+    NDS_SchildFlaecheComponent "{BA3A042079577C64}" {
+     m_iFlaeche 0
+     m_fBreite 118.42
+     m_fHoehe 140
+     m_fSichtweite 20
+     m_fAufloesung 2
+    }
+   }
+   coords -0.00154 0.884 0.04094
+   angleY 15.569
+  }
+  GenericEntity {
+   ID "F9131E81D51CB267"
+   components {
+    Hierarchy "{E782D0C0665D3BD0}" {
+    }
+    MeshObject "{1F65D01269FDE327}" {
+     Object "{732453E20314B503}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_90x140.xob"
+     PixelSizeScale 12
+    }
+    NDS_SchildFlaecheComponent "{98AB98475FE1633B}" {
+     m_iFlaeche 1
+     m_fBreite 118.42
+     m_fHoehe 140
+     m_fSichtweite 20
+     m_fAufloesung 2
+    }
+   }
+   coords -0.00154 0.884 -0.04094
+   angleY 164.431
+  }
+ }
+}

@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "0D2F24A49A97836F"
+ components {
+  Hierarchy "{EF73B5D73B2417B1}" {
+  }
+  MeshObject "{D2838537A855BDA8}" {
+   Object "{62AD03CAF559E8DC}Assets/NDS_Schilder/Baukasten/NDS_Wildwarner.xob"
+   PixelSizeScale 12
+  }
+  NDS_AnhaftungComponent "{814ED02A6D4E5BEB}" {
+  }
+ }
+}

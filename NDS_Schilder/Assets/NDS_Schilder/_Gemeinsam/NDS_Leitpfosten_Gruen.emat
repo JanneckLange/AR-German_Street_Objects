@@ -1,0 +1,8 @@
+MatPBRDecal {
+ Color 0.115 0.145 0.025 1
+ AlphaMul 1
+ BlendMode AlphaBlend
+ RoughnessScale 0.95
+ MetalnessScale 0
+ OpacityMap "{C2F7D01EAA9785FA}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gruen_A.edds"
+}

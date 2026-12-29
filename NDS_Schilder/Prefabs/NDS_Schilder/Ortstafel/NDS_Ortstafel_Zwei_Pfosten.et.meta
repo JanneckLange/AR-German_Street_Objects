@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{20DA6E94BD164B9C}Prefabs/NDS_Schilder/Ortstafel/NDS_Ortstafel_Zwei_Pfosten.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,80 @@
+GenericEntity {
+ ID "0896D583A7C08C68"
+ components {
+  Hierarchy "{E750C2C316A44FA7}" {
+  }
+  MeshObject "{E573C8FC10274183}" {
+   Object "{A744605A4E31441E}Assets/NDS_Schilder/Leitpfosten/NDS_Leitpfosten_Geknickt.xob"
+   Materials {
+    MaterialAssignClass "{3F1EE08534C342F8}" {
+     SourceMaterial "NDS_Leitpfosten_Neu"
+     AssignedMaterial "{B177C86A59DE6CEF}Assets/NDS_Schilder/_Gemeinsam/NDS_Leitpfosten_Gebraucht.emat"
+    }
+   }
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 7.8
+  }
+  RigidBody "{E7AA3E7E41F2C4ED}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{6EC0136336B50DDB}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 150
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{F14BB5687F1DDE98}" {
+     m_ModelPrefabs {
+      "{643BCEA38E0FD6D4}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_Geknickt_dbr.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 1
+     m_eMaterialSoundType PLASTIC_SOLID
+    }
+    SCR_ParticleSpawnable "{A9FBCE6BCE98F23F}" {
+     m_vOffsetPosition 0 0.5 0
+     m_Particle "{8887E6197E822945}Particles/Props/Dest_Prop_Plastic_Small.ptc"
+    }
+   }
+   m_bDeleteAfterFinalPhase 0
+   m_aDamagePhases {
+    SCR_DamagePhaseData "{313F6F0B4C4A43ED}" {
+     m_fPhaseHealth 1000
+     m_PhaseModel "{8A1B2CBE1CC2CD91}Assets/NDS_Schilder/Leitpfosten/Dst/NDS_Leitpfosten_dst_Gruen.xob"
+     m_bUseMaterialsFromParent 1
+    }
+   }
+   m_eMaterialSoundType BREAK_PLASTIC
+  }
+  RplComponent "{C8DF06FFAB65212B}" {
+  }
+ }
+ Flags 0x403 0
+ {
+  GenericEntity {
+   ID "C7CB2D76A148C58A"
+   components {
+    Hierarchy "{F7FBA9B59CA542D4}" {
+    }
+    MeshObject "{19DC94C5E5B754C6}" {
+     Object "{5AA370A7FA52EDCB}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag_Geknickt.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 11.1
+    }
+    NDS_AnhaftungComponent "{219D84DBAF037D60}" {
+     m_sBruchmodell "{601A555E04B0BA99}Assets/NDS_Schilder/Leitpfosten/Decals/NDS_Gruenbelag_Geknickt_oben.xob"
+    }
+   }
+   coords 0 0 0
+  }
+ }
+}

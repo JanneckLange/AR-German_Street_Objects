@@ -1,0 +1,49 @@
+GenericEntity : "{79B33FAFEF342743}Prefabs/NDS_Schilder/Ortstafel/NDS_Ortstafel_Einzelpfosten.et" {
+ ID "34C542495946A388"
+ components {
+  SCR_EditableEntityComponent "{86904FCB50355297}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{DE1757F2C2BFB7A4}" {
+    Name "#NDS-EditableEntity_Ortstafel_Einzelpfosten_Name"
+    m_Image "{340CC1269B3D215D}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Ortstafel_Einzelpfosten.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{3989294A527D5357}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{352534E2790D9911}" {
+     m_iParentID -1
+     m_Mesh "{C0794E6D22CD9E60}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{F4A30B7D10F87EB2}" {
+     m_iParentID 0
+     m_Mesh "{76526886D9069042}Assets/NDS_Schilder/Baukasten/NDS_Tafel_900x600_Flach_Schelle76.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 2.3 -0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{C6D144BB9FB7A32A}" {
+     m_iParentID 0
+     m_Mesh "{76526886D9069042}Assets/NDS_Schilder/Baukasten/NDS_Tafel_900x600_Flach_Schelle76.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 2.3 -0
+     m_vAngles 0 180 0
+    }
+   }
+  }
+ }
+}

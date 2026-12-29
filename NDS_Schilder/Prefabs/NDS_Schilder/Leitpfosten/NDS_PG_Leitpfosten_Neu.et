@@ -1,0 +1,18 @@
+NDS_LeitpfostenGeneratorEntity {
+ ID "0720457A93BC19D4"
+ Flags 0x100003 0
+ m_PrefabNames {
+  "{31B2F600DA797FE7}Prefabs/NDS_Schilder/Leitpfosten/NDS_Leitpfosten_Neu.et"
+ }
+ m_Weights {
+  1
+ }
+ m_fDistance 50
+ m_aPfostenStation {
+  "{A990DC81A4ACD427}Prefabs/NDS_Schilder/Leitpfosten/NDS_Leitpfosten_Neu_Station.et"
+ }
+ m_aGewichteStation {
+  1
+ }
+ m_sKlasse "B"
+}
