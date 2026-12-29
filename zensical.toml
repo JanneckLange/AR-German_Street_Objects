@@ -1,0 +1,31 @@
+[project]
+site_name = "NDS Schilder"
+site_description = "Deutsche Schilder und Straßenausstattung für Arma Reforger"
+site_url = "https://jannecklange.github.io/AR-German_Street_Objects/"
+docs_dir = "docs"
+site_dir = "site"
+nav = [
+  { "Start" = "index.md" },
+  { "Handbuch" = [
+    { "Ortstafeln" = "objekte/ortstafeln.md" },
+    { "Wegweiser" = "objekte/wegweiser.md" },
+    { "Leitpfosten" = "objekte/leitpfosten.md" },
+  ] },
+  { "Katalog" = "katalog.md" },
+  { "Aufstellen" = "aufstellen.md" },
+  { "Grenzen" = "grenzen.md" },
+  { "Lizenzen" = "lizenzen.md" },
+]
+
+[project.theme]
+language = "de"
+
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Dunkel"
+
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Hell"

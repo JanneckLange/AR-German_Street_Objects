@@ -9,6 +9,10 @@ Dieses Repository ist die Mod: Es wird mit der `addon.gproj` in den Arma Reforge
 
 Geprüft ist der Stand im Spielmodus der Workbench, nicht im veröffentlichten Spiel, im Mehrspieler oder auf einem Dedicated Server.
 
+## Doku
+
+Das Handbuch steht in [docs/index.md](docs/index.md): was die Schilder bedeuten, wo sie an deutschen Straßen stehen und wie sie im World Editor aufgestellt werden.
+
 ## Lizenzen und Urheber
 
 - Schrift "Alte DIN 1451 Mittelschrift" von Peter Wiegel (CAT-Fonts), SIL Open Font License 1.1.

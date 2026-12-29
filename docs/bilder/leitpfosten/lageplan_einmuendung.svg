@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-label="Lageplan Einmündung: an beiden Ecken der durchgehenden Straße steht ein Leitpfosten mit gelben Rückstrahlern" font-family="Segoe UI, Arial, sans-serif"><title>Lageplan Einmündung: an beiden Ecken der durchgehenden Straße steht ein Leitpfosten mit gelben Rückstrahlern</title>
+<rect x="0" y="0" width="1000" height="400" fill="#f6f6f1" rx="10"/>
+<rect x="0" y="40" width="1000" height="360" fill="#d5e0c0" />
+<path d="M420 178 Q470 178 470 250 V380 H530 V250 Q530 178 580 178 Z" fill="#7f8388" />
+<rect x="0" y="122" width="1000" height="56" fill="#7f8388" />
+<line x1="0" y1="150" x2="1000" y2="150" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="22 16"/>
+<line x1="500" y1="200" x2="500" y2="380" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="18 14"/>
+<line x1="504" y1="200" x2="528" y2="200" stroke="#fff" stroke-width="4" />
+<g transform="translate(100 195) rotate(0) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(255 195) rotate(0) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(405 195) rotate(0) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#f6c500" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(595 195) rotate(0) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#f6c500" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(745 195) rotate(0) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(900 195) rotate(0) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(100 105) rotate(180) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(255 105) rotate(180) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(405 105) rotate(180) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(595 105) rotate(180) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(745 105) rotate(180) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(900 105) rotate(180) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g>
+<g transform="translate(450 345) rotate(90) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g></g>
+<g transform="translate(550 345) rotate(90) scale(1)"><g transform="translate(0 0) rotate(180) scale(1)"><path d="M-6 9 L-6 -4 L0 -10 L6 -4 L6 9 Z" fill="#fff" stroke="#1c1e20" stroke-width="2.2"/></g></g>
+<line x1="330" y1="262" x2="396" y2="208" stroke="#5d646b" stroke-width="1.4" /><circle cx="396" cy="208" r="3" fill="#5d646b" />
+<text x="322" y="262" font-size="17" fill="#22262a" text-anchor="end">gelb: am Ende der Ausrundung,</text><text x="322" y="284.1" font-size="17" fill="#22262a" text-anchor="end">je Ecke ein Pfosten</text>
+<line x1="672" y1="262" x2="604" y2="208" stroke="#5d646b" stroke-width="1.4" /><circle cx="604" cy="208" r="3" fill="#5d646b" />
+<text x="680" y="268" font-size="17" fill="#22262a" text-anchor="start">gelb</text>
+<text x="680" y="330" font-size="17" fill="#22262a" text-anchor="start">Nebenstraße: eigene weiße Reihe,</text><text x="680" y="352.1" font-size="17" fill="#22262a" text-anchor="start">beginnt hinter der Einmündung</text>
+<line x1="672" y1="326" x2="562" y2="344" stroke="#5d646b" stroke-width="1.4" /><circle cx="562" cy="344" r="3" fill="#5d646b" />
+<line x1="300" y1="78" x2="398" y2="100" stroke="#5d646b" stroke-width="1.4" /><circle cx="398" cy="100" r="3" fill="#5d646b" />
+<text x="294" y="80" font-size="17" fill="#22262a" text-anchor="end">gegenüber geht die Reihe weiß weiter</text>
+<text x="20" y="28" font-size="17" fill="#22262a" text-anchor="start" font-weight="700">Leitpfosten an einer Einmündung</text>
+</svg>

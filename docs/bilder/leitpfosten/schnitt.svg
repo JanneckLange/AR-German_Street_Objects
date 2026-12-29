@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-label="Schnitt am rechten Fahrbahnrand: 0,50 m Abstand, 1,00 m hoch, 0,55 m im Boden" font-family="Segoe UI, Arial, sans-serif"><title>Schnitt am rechten Fahrbahnrand: 0,50 m Abstand, 1,00 m hoch, 0,55 m im Boden</title>
+<rect x="0" y="0" width="1000" height="440" fill="#f6f6f1" rx="10"/>
+<rect x="0" y="40" width="1000" height="245" fill="#e4eef5" />
+<rect x="0" y="285" width="1000" height="155" fill="#b79a78" />
+<path d="M0 273 H330 V311 H0 Z" fill="#7f8388" />
+<path d="M330 273 L370 285 H1000 V299 H330 Z" fill="#8fb07a" />
+<rect x="436.05" y="285" width="23.1" height="115.5" fill="#efefe9" stroke="#1c1e20" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M436.05 285 L436.05 84.45 L459.15000000000003 75 L459.15000000000003 285 Z" fill="#fff" stroke="#1c1e20" stroke-width="1.6"/><path d="M436.05 170.55 L436.05 120.15 L459.15000000000003 109.65 L459.15000000000003 160.05 Z" fill="#1c1e20" /><rect x="443.82" y="123.3" width="7.56" height="37.8" fill="#e9eef2" stroke="#888" stroke-width="1"/>
+<line x1="330" y1="235" x2="435" y2="235" stroke="#b3261e" stroke-width="1.6" /><g transform="translate(330 235) rotate(0) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><g transform="translate(435 235) rotate(180) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><text x="382.5" y="225" font-size="17" fill="#b3261e" text-anchor="middle" font-weight="700">0,50 m</text>
+<line x1="330" y1="225" x2="330" y2="273" stroke="#b3261e" stroke-width="1.4" />
+<line x1="507.6" y1="285" x2="507.6" y2="75" stroke="#b3261e" stroke-width="1.6" /><g transform="translate(507.6 285) rotate(-90) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><g transform="translate(507.6 75) rotate(90) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><text x="519.6" y="185" font-size="17" fill="#b3261e" text-anchor="start" font-weight="700">1,00 m über Fahrbahnrand</text>
+<line x1="461.6" y1="75" x2="517.6" y2="75" stroke="#b3261e" stroke-width="1.2" />
+<line x1="507.6" y1="400.5" x2="507.6" y2="285" stroke="#b3261e" stroke-width="1.6" /><g transform="translate(507.6 400.5) rotate(-90) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><g transform="translate(507.6 285) rotate(90) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><text x="519.6" y="347.75" font-size="17" fill="#b3261e" text-anchor="start" font-weight="700">0,55 m im Boden</text>
+<line x1="461.6" y1="400.5" x2="517.6" y2="400.5" stroke="#b3261e" stroke-width="1.2" />
+<line x1="300" y1="118" x2="437.6" y2="138" stroke="#5d646b" stroke-width="1.4" /><circle cx="437.6" cy="138" r="3" fill="#5d646b" />
+<text x="292" y="100" font-size="17" fill="#22262a" text-anchor="end">schwarzes Band fällt</text><text x="292" y="122.1" font-size="17" fill="#22262a" text-anchor="end">zur Fahrbahn hin ab</text>
+<text x="90" y="298" font-size="16" fill="#fff" text-anchor="start">befestigte Fahrbahn</text>
+<text x="20" y="28" font-size="17" fill="#22262a" text-anchor="start" font-weight="700">Schnitt am rechten Fahrbahnrand</text>
+</svg>
