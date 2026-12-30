@@ -28,7 +28,7 @@ in der Nebenstraße bis Heidehof.
 |---|---|
 | Vorwegweiser für den Verkehr aus Nachbarort | geradeaus Kreisstadt, rechts Heidehof, links leer |
 | Vorwegweiser für den Verkehr aus Kreisstadt | geradeaus Nachbarort, links Heidehof, rechts leer |
-| Pfeilwegweiser in die Nebenstraße | Heidehof 1,5, ohne Nummer |
+| Pfeilwegweiser in die Nebenstraße | Heidehof 1,5, ohne Nummer, weißer Grund (kleine Straße, Zeichen 419) |
 | Doppelter Pfeilwegweiser gegenüber der Nebenstraße | rechts Kreisstadt 12 mit Nummer 999, links Nachbarort 4 mit Nummer 999 |
 | Nummernschild hinter dem Abzweig | 999 |
 
@@ -40,7 +40,8 @@ in der Nebenstraße bis Heidehof.
 |---|---|---|
 | Vorwegweiser | 100 bis 250 m vor dem Knoten, rechts, rechtwinklig zur Fahrbahn | Praxis [4] |
 | Pfeilwegweiser für den Verkehr auf der Bundesstraße | im Knoten **hinter** dem Abbiegepunkt, Spitze in die Zielrichtung | Praxis [4] |
-| Pfeilwegweiser für den Verkehr aus der Nebenstraße | gegenüber der Einmündung, lesbar beim Halten | geschätzt |
+| dieselben, genaue Stelle | an der hinteren Ecke der Nebenstraße, bis 5 m hinter dem Ende der Ausrundung. Für Rechtsabbieger steht er rechts der Bundesstraße, für Linksabbieger links. | geschätzt |
+| Pfeilwegweiser für den Verkehr aus der Nebenstraße | gegenüber der Einmündung, parallel zur Bundesstraße, auch wenn die Nebenstraße schräg ankommt. Lesbar beim Halten. | geschätzt |
 | Nummernschild | rechts, 50 bis 150 m hinter dem Knoten, je Fahrtrichtung eines | geschätzt |
 | alle | 1,50 m neben der befestigten Fahrbahn | belegt [1] |
 
@@ -65,13 +66,15 @@ Testaufstellung auf einer Karte des Spiels, mit den voreingestellten Texten.
 
 ## So geht es im World Editor
 
-1. Am Abzweig beginnen: den Pfeilwegweiser hinter den Abbiegepunkt stellen, 1,50 m zwischen Tafelkante und Asphalt.
+1. Am Abzweig beginnen: den Pfeilwegweiser an die hintere Ecke der Nebenstraße stellen, 1,50 m zwischen Tafelkante und Asphalt. Der Ursprung der Prefabs liegt in der Mitte
+   zwischen den Pfosten; wie weit er vom Asphalt entfernt sein muss, steht in der Tabelle unten.
 2. Drehen: Ungedreht zeigt die Vorderseite nach Norden (+z). Sie zeigt zum Verkehr, der sie lesen soll, also **Fahrtrichtung + 180 Grad**. Der Wegweiser
    gegenüber der Einmündung schaut in die Nebenstraße hinein.
 3. "Links" und "Rechts" im Namen des Prefabs meinen die Spitze, von vorn gesehen.
 4. Texte ändern: im Prefab die Tafel wählen (Kind der Aufstellung). Pfeile haben `NDS_PfeilwegweiserComponent`, der Vorwegweiser `NDS_VorwegweiserComponent`,
-   das Nummernschild `NDS_NummernschildComponent`. Beim doppelten Wegweiser hat jede Tafel ihre eigenen Felder.
-5. Am Vorwegweiser ein Ziel leer lassen, wenn es dort keinen Arm gibt.
+   das Nummernschild `NDS_NummernschildComponent`. Beim doppelten Wegweiser hat jede Tafel ihre eigenen Felder: oben der Pfeil nach rechts, unten der nach links.
+   Alle Felder und ihre Voreinstellungen stehen unter [Aufstellen](../aufstellen.md).
+5. Am Vorwegweiser ein Ziel leeren, wenn es dort keinen Arm gibt. Ab Werk sind alle drei Arme beschriftet.
 6. Vorwegweiser 100 bis 250 m davor, Nummernschild 50 bis 150 m dahinter, dann alles für die Gegenrichtung.
 7. An die Ecken der Einmündung gehören gelbe [Leitpfosten](leitpfosten.md).
 
@@ -81,13 +84,15 @@ Testaufstellung auf einer Karte des Spiels, mit den voreingestellten Texten.
 |---|---|---|
 | ![Vorwegweiser](../bilder/wegweiser/vorwegweiser.jpg) | ![Doppelter Pfeilwegweiser](../bilder/wegweiser/pfeilwegweiser_doppelt.jpg) | ![Nummernschild](../bilder/wegweiser/nummernschild.jpg) |
 
-| Prefab | Zeichen | Tafel |
-|---|---|---|
-| `NDS_Vorwegweiser` | 438 | 2,75 x 1,50 m |
-| `NDS_Pfeilwegweiser_Bundesstrasse_Links`, `NDS_Pfeilwegweiser_Bundesstrasse_Rechts` | 415 | 2,50 x 0,45 m, mit Nummer |
-| `NDS_Pfeilwegweiser_Links`, `NDS_Pfeilwegweiser_Rechts` | 418, mit weißem Grund 419 | 2,00 x 0,45 m |
-| `NDS_Pfeilwegweiser_Doppelt` | 415 rechts und 418 links | 2,50 und 2,00 m breit |
-| `NDS_Nummernschild` | 401 | 0,42 x 0,25 m |
+| Prefab | Zeichen | Tafel | Ursprung bis Asphalt |
+|---|---|---|---|
+| `NDS_Vorwegweiser` | 438 | 2,75 x 1,50 m | 2,90 m |
+| `NDS_Pfeilwegweiser_Bundesstrasse_Links`, `NDS_Pfeilwegweiser_Bundesstrasse_Rechts` | 415 | 2,50 x 0,45 m, mit Nummer | 2,60 m |
+| `NDS_Pfeilwegweiser_Links`, `NDS_Pfeilwegweiser_Rechts` | 418, mit weißem Grund 419 | 2,00 x 0,45 m | 2,35 m |
+| `NDS_Pfeilwegweiser_Doppelt` | 415 rechts und 418 links | 2,50 und 2,00 m breit | 1,55 m, parallel zur Straße |
+| `NDS_Nummernschild` | 401 | 0,42 x 0,25 m | 1,70 m |
+
+Die Abstände ergeben 1,50 m bis zur Kante der Tafel. Bei den Pfeilen gilt das, wenn die Spitze von der Bundesstraße weg zeigt.
 
 An jeder Tafel lassen sich Nummer und Grundfarbe ändern. Aus dem linken Pfeil des doppelten Wegweisers wird mit der Nummer 999 ein Zeichen 415.
 

@@ -33,15 +33,17 @@ Heißt der Kreis wie der Ort, bleibt die zweite Zeile leer.
 | "Zusammenhängend" zählt nur, was von dieser Straße erschlossen ist, also Zufahrt oder Tür zur Straße hat. | belegt [1] |
 | Rechts für den, der hineinfährt. Eine zweite Tafel links nur, wenn die rechte schlecht zu sehen ist. | belegt [1] |
 | Etwa rechtwinklig zur Fahrbahn. | belegt [1] |
-| 1,50 m neben der befestigten Fahrbahn, innerorts genügen 0,50 m. | belegt [1] |
-| 0 bis 30 m vor dem ersten Grundstück. | geschätzt, kein Maß vorgeschrieben |
+| 1,50 m zwischen der befestigten Fahrbahn und der nächsten Kante der Tafel, innerorts genügen 0,50 m. | belegt [1] |
+| 0 bis 30 m vor der Grenze des ersten bebauten Grundstücks. | geschätzt, kein Maß vorgeschrieben |
 | Auch auf kleinen öffentlichen Straßen. Auf gesperrten Wirtschaftswegen steht keine. | belegt [1] / geschätzt |
 
 ![Schnitt mit Höhen und Abständen](../bilder/ortstafeln/schnitt.svg)
 
 Die Höhen stecken schon im Prefab: Auf den Boden setzen genügt. Die gestrichelten Teile stehen im Boden.
 
-![Platzhalter: Ortseingang aus Fahrersicht](../bilder/platzhalter/ortstafeln_ortseingang.svg)
+![Ortseingang aus Fahrersicht: Ortstafel rechts vor den ersten Häusern, davor die letzten Leitpfosten](../bilder/ortstafeln/strasse_ortseingang.jpg)
+
+Testaufstellung auf einer Karte des Spiels, mit den voreingestellten Texten.
 
 ## Wo steht sie nicht?
 
@@ -53,15 +55,15 @@ Die Höhen stecken schon im Prefab: Auf den Boden setzen genügt. Die gestrichel
 
 ## So geht es im World Editor
 
-1. Prefab wählen (Tabelle unten) und an die Straße ziehen, 1,50 m neben den Asphalt.
+1. Prefab wählen (Tabelle unten) und an die Straße ziehen. Der Ursprung liegt in der Mitte der Tafel: Von dort bis zum Asphalt sind es 2,00 m (1,50 m und die halbe Tafel).
 2. Drehen: Ungedreht zeigt die Vorderseite nach Norden (+z). Sie muss zum einfahrenden Verkehr zeigen, also **Fahrtrichtung + 180 Grad**. Beispiel:
    Die Straße führt nach Osten (90 Grad) in den Ort, die Tafel bekommt 270 Grad.
 3. Die Entity wählen und am Baustein `NDS_OrtstafelComponent` die Texte eintragen: Ortsname, Zusatz, nächster Ort, Entfernung.
 4. Den Pfeil auf der Rückseite einstellen: 0 = geradeaus, 90 = rechts, -90 = links. Ohne Pfeil das Häkchen entfernen.
 5. Am anderen Ende des Ortes dasselbe mit dem dortigen Nachbarort.
-6. Im Spielmodus ansehen: Der World Editor zeigt nur eine Vorschau in Prüfschrift.
+6. Im Spielmodus ansehen: Der World Editor zeigt nur eine Vorschau in Prüfschrift, und zwar von vorn und bis 50 m Entfernung. Sonst ist die Tafel dort schwarz.
 
-![Platzhalter: Texte eines Schildes im World Editor](../bilder/platzhalter/schilder_editor.svg)
+![World Editor: Ortstafel gewählt, rechts der Baustein mit seinen Textfeldern, in der Ansicht die Vorschau in Prüfschrift](../bilder/ortstafeln/editor.jpg)
 
 ## Was gehört zusammen?
 
@@ -69,11 +71,11 @@ Die Höhen stecken schon im Prefab: Auf den Boden setzen genügt. Die gestrichel
 |---|---|---|
 | ![Ortstafel an einem Pfosten](../bilder/ortstafeln/einzelpfosten.jpg) | ![Ortstafel an zwei Pfosten](../bilder/ortstafeln/zwei_pfosten.jpg) | ![Rückseite der Ortstafel im Rohrrahmen](../bilder/ortstafeln/rohrrahmen_hinten.jpg) |
 
-| Prefab | Aufbau | Unterkante |
-|---|---|---|
-| `NDS_Ortstafel_Rohrrahmen` | Tafel im gebogenen Rohrrahmen mit zwei Beinen | 1,00 m |
-| `NDS_Ortstafel_Einzelpfosten` | zwei flache Tafeln, vorn und hinten an einem Pfosten | 2,00 m |
-| `NDS_Ortstafel_Zwei_Pfosten` | zwei Tafeln mit Randprofil an zwei Pfosten | 2,00 m |
+| Prefab | Aufbau | Breite | Unterkante |
+|---|---|---|---|
+| `NDS_Ortstafel_Rohrrahmen` | Tafel im gebogenen Rohrrahmen mit zwei Beinen | 1,02 m mit Rahmen | 1,00 m |
+| `NDS_Ortstafel_Einzelpfosten` | zwei flache Tafeln, vorn und hinten an einem Pfosten | 0,90 m | 2,00 m |
+| `NDS_Ortstafel_Zwei_Pfosten` | zwei Tafeln mit Randprofil an zwei Pfosten | 0,90 m | 2,00 m |
 
 Alle drei tragen dieselben Texte und haben beide Seiten. Innerhalb eines Ortes am besten eine Bauart für alle Eingänge nehmen (geschätzt).
 Über einem Radweg müsste die Unterkante 2,20 m hoch sein (belegt [1]). So hoch ist keine der drei: Die Tafel steht dann neben dem Weg.

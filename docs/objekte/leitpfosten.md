@@ -25,8 +25,8 @@ kleine Tafeln, an denen Polizei, Rettungsdienst und Straßenmeisterei ablesen, w
 
 ![Abschnitt, Station und die beiden Tafeln](../bilder/leitpfosten/station.svg)
 
-- Jede Straße ist in **Abschnitte** geteilt. Ein Abschnitt reicht von einem Netzknoten (Kreuzung oder Einmündung klassifizierter Straßen) zum nächsten. Die Nummern steigen in
-  Zehnerschritten: 10, 20, 30.
+- Jede Straße ist in **Abschnitte** geteilt. Ein Abschnitt reicht von einem Netzknoten zum nächsten. Netzknoten sind Kreuzungen und Einmündungen von
+  Bundes-, Landes- und Kreisstraßen; Gemeindestraßen und Feldwege zählen nicht. Die Nummern steigen in Zehnerschritten: 10, 20, 30.
 - Die **Station** ist die Entfernung vom Anfang des Abschnitts. Sie beginnt in jedem Abschnitt neu bei 0.
 - Alle **200 m** steht ein Stationszeichen: 0,2 - 0,4 - 0,6 und so weiter.
 - Ein Pfosten trägt vorn und hinten verschiedene Tafeln: eine mit Abschnitt und Station, eine mit Land, Kreis und Straßennummer. Von Zeichen zu Zeichen tauschen sie die
@@ -62,17 +62,19 @@ Je enger die Kurve, desto dichter stehen die Pfosten. In engen Kurven (bis 100 m
 | Abstand mit Kurvenfaktor 2 (Voreinstellung) | 6 m | 10 m | 20 m | 30 m | 40 m | 50 m | 50 m |
 
 Die Voreinstellung setzt halb so viele Pfosten wie die Vorschrift von 1957. Kurvenfaktor 1 folgt ihr genau und wirkt sehr dicht.
+Auf jeder vollen 200-m-Station steht auch in der Kurve ein Pfosten. Dazwischen rückt der Generator die Abstände passend zusammen.
 
-![Platzhalter: Kurve aus Fahrersicht](../bilder/platzhalter/leitpfosten_kurve.svg)
+![Kurve aus Fahrersicht, gesetzt vom Generator mit Kurvenfaktor 2](../bilder/leitpfosten/kurve.jpg)
 
 ### Einmündung
 
 ![Lageplan einer Einmündung mit gelben Pfosten](../bilder/leitpfosten/lageplan_einmuendung.svg)
 
-An jeder Ecke der durchgehenden Straße steht ein gelber Pfosten, etwa dort, wo die Ausrundung endet (belegt [1]). Gegenüber geht die Reihe weiß weiter. Wo die Reihe der
-Nebenstraße beginnt, ist geschätzt.
+An jeder Ecke der durchgehenden Straße steht ein gelber Pfosten, etwa dort, wo die Ausrundung endet (belegt [1]). Gegenüber geht die Reihe weiß weiter. An einer
+Kreuzung stehen vier gelbe, auf jeder Seite zwei. Vom gelben Pfosten bis zum nächsten weißen ist es höchstens der übliche Abstand, auf der Geraden also 50 m (geschätzt).
+Wo die Reihe der Nebenstraße beginnt, ist geschätzt.
 
-![Platzhalter: Leitpfosten bei Nacht](../bilder/platzhalter/leitpfosten_nacht.svg)
+![Einmündung bei Nacht im Abblendlicht: rechts die gelben Rechtecke, links die beiden Punkte](../bilder/leitpfosten/nacht.jpg)
 
 ### Wildwarner
 
@@ -94,12 +96,17 @@ der von der Straße abgewandten Seite (belegt für Brandenburg [5]).
 1. Die Linie (Spline) der Straße wählen oder eine eigene auf die Straßenmitte legen. Ihre Zeichenrichtung ist die Richtung der steigenden Station.
 2. `NDS_PG_Leitpfosten_Neu` oder `NDS_PG_Leitpfosten_Gebraucht` als Kind unter die Linie legen. Die Pfosten erscheinen sofort.
 3. `Strassenbreite` einstellen: 7,1 bei Asphaltstraßen mit Road Width 8, 10,6 bei Road Width 12.
-4. Stationszeichen beschriften: Abschnitt, Station Anfang, Klasse (B, L oder K), Nummer, Kreis. Ohne Stationszeichen die Liste `Pfosten Station` leeren.
-5. Zustände mischen: In `Prefab Names` mehrere Pfosten eintragen, in `Weights` ihre Häufigkeit, zum Beispiel 20 gebrauchte auf 1 geknickten.
-6. An Einmündungen und in Orten am Punkt der Linie `Generate` ausschalten. Die gelben Pfosten von Hand setzen.
-7. Beginnt hinter einer Kreuzung ein neuer Abschnitt, dort eine neue Linie mit eigenem Generator und Station Anfang 0 legen.
+4. Stationszeichen beschriften: Abschnitt, Station Anfang (Station am ersten Punkt der Linie, in Metern), Klasse (B, L oder K), Nummer, Kreis. Ohne Stationszeichen die
+   Liste `Pfosten Station` leeren.
+5. Zustände mischen: In `Prefab Names` mehrere Pfosten eintragen, in `Weights` ihre Häufigkeit. 200 gebrauchte auf 1 geknickten ergeben etwa einen geknickten auf 5 km.
+6. An Einmündungen und in Orten eine Lücke lassen: Vor und hinter der Lücke braucht die Linie je einen Punkt. Dem vorderen unter `Data` ein `PrefabGeneratorPointData` geben
+   und dort `Generate` ausgeschaltet lassen. Es gilt von diesem Punkt bis zum nächsten, für **beide** Ränder. Die gelben Pfosten und die fehlenden weißen gegenüber von
+   Hand setzen.
+7. Beginnt hinter einer Kreuzung ein neuer Abschnitt, dort eine neue Linie mit eigenem Generator legen. Station Anfang ist dann die Entfernung vom Knoten bis zum ersten
+   Punkt der Linie: Beginnt sie 20 m dahinter, 20 eintragen.
+8. Am ersten und am letzten Punkt einer Linie steht immer ein Pfosten. Steht dort schon einer, zum Beispiel ein gelber, die Linie kürzer enden lassen.
 
-![Platzhalter: Generator unter der Straßenlinie im World Editor](../bilder/platzhalter/leitpfosten_editor.svg)
+![World Editor: Der Generator liegt als Kind unter der Linie der Straße, rechts unten seine Felder](../bilder/leitpfosten/editor.jpg)
 
 ### Von Hand
 

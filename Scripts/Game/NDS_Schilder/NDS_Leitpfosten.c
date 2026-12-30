@@ -403,6 +403,33 @@ class NDS_LeitpfostenGeneratorEntity : PrefabGeneratorEntity
 	}
 
 	//------------------------------------------------------------------------------------------------
+	//! "Generate" am Punkt gilt von dort bis zum naechsten Punkt. Das Spiel sucht die Punktdaten bei einer Spline unter der falschen Nummer
+	//! (Stuetzpunkt statt Ankerpunkt): Die Luecke fehlt dann oder reicht bis zum Ende der Linie
+	override protected array<ref SCR_PrefabGeneratorPointMeta> GetMetaListSplineFromShapeOffset()
+	{
+		array<ref SCR_PrefabGeneratorPointMeta> metas = super.GetMetaListSplineFromShapeOffset();
+		array<int> anker = m_ShapeNextPointHelper.GetAnchorPointIndices();
+		map<int, ref ShapePointDataScriptBase> daten = GetFirstPointDataMap(PrefabGeneratorPointData);
+		if (!anker || !daten)
+			return metas;
+
+		bool setzen = true;
+		foreach (int i, SCR_PrefabGeneratorPointMeta meta : metas)
+		{
+			int punkt = anker.Find(i);
+			if (punkt >= 0)
+			{
+				PrefabGeneratorPointData angabe = PrefabGeneratorPointData.Cast(daten.Get(punkt));
+				setzen = !angabe || angabe.m_bGenerate;
+			}
+
+			meta.m_bGenerate = setzen;
+		}
+
+		return metas;
+	}
+
+	//------------------------------------------------------------------------------------------------
 	override protected void Generate()
 	{
 		WorldEditorAPI api = _WB_GetEditorAPI();
