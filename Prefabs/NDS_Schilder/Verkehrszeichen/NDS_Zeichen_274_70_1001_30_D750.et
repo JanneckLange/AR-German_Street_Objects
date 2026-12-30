@@ -1,0 +1,213 @@
+GenericEntity {
+ ID "FBFEC3FFF7B8D8E0"
+ components {
+  Hierarchy "{0D074B4B92EF707F}" {
+  }
+  NDS_VerfallComponent "{DE682DAB033DC9F3}" {
+   m_iZustand 0
+  }
+  NDS_ZusatzzahlComponent "{3A938510DBE1276B}" {
+   m_sText "500 m"
+   m_fBreite 750
+   m_fHoehe 412
+   m_bPfeile 1
+  }
+  NDS_VerbundComponent "{83CF2EED943528FE}" {
+  }
+ }
+ {
+  GenericEntity {
+   ID "A6661DC60DAF5162"
+   components {
+    Hierarchy "{4138766E0EBC3BF3}" {
+    }
+    MeshObject "{9B2362D2E1B7B39B}" {
+     Object "{2178374AD088AEA9}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_5000.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 2.4
+    }
+    RigidBody "{309205F254FA11FC}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{28FD456D3E2341FF}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{2B4FDE03F39CA927}" {
+       m_ModelPrefabs {
+        "{2694A742709BF0A3}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_5000_dbr_T300.xob"
+       }
+       m_fMass 11
+       m_eMaterialSoundType METAL_POLE
+      }
+      SCR_ParticleSpawnable "{49BB205EA30F6DD6}" {
+       m_vOffsetPosition 0 1.3 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_bDeleteAfterFinalPhase 0
+     m_aDamagePhases {
+      SCR_DamagePhaseData "{83685140B976661C}" {
+       m_fPhaseHealth 1000
+       m_PhaseModel "{F7F820423173980C}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_5000_dst_T300.xob"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL_POLE
+    }
+    RplComponent "{6F37970271826D7F}" {
+    }
+    NDS_VerfallComponent "{A7E91A027A47B2A2}" {
+     m_iZustand -1
+     m_sGebraucht "{D5A81F647A1BC771}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_3300_1.xob"
+     m_sStark "{19EB996E6DE3E19B}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_3300_2.xob"
+     m_sGebrauchtBruch "{1A7E33B95B915E20}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_3300_oben_1.xob"
+     m_sStarkBruch "{B3243BA50E25CDB8}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_3300_oben_2.xob"
+     m_sGebrauchtStumpf "{49E8AECDD0E9074F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_1.xob"
+     m_sStarkStumpf "{80F0A2F279B5AF7C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_2.xob"
+     m_fGelaende 0.3
+    }
+   }
+   coords -0 -0.3 0
+   Flags 0x403 0
+  }
+  GenericEntity {
+   ID "67F2AEC8E94A5C51"
+   components {
+    Hierarchy "{354E0F3B7635BAC7}" {
+    }
+    MeshObject "{6B0186B780C91CE3}" {
+     Object "{ABE7B48FF5211197}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Ronde_750_Schelle76.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 11.3
+    }
+    RigidBody "{58AD6B9D004C693B}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{C45E385A7D025797}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{A1E39F2044A36830}" {
+       m_ModelPrefabs {
+        "{ABE7B48FF5211197}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Ronde_750_Schelle76.xob"
+       }
+       m_bUseMaterialsFromParent 1
+       m_fMass 5
+       m_eMaterialSoundType METAL_LIGHT
+      }
+      SCR_ParticleSpawnable "{27D502B8EBFB693C}" {
+       m_vOffsetPosition 0 0 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL
+    }
+    RplComponent "{5BD94701C3601EC3}" {
+    }
+    NDS_VerfallComponent "{DBEB1640C5E9D49B}" {
+     m_iZustand -1
+     m_sGebraucht "{273619BF37FCE1F3}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_1.xob"
+     m_sStark "{2C5FFFA8B3B97F0B}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_2.xob"
+     m_iMuster 0
+     m_sGebraucht2 "{BE862F8FD3629C83}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_B_1.xob"
+     m_sStark2 "{39580FD5AE27F31F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_B_2.xob"
+    }
+   }
+   coords 0 2.797 -0
+   Flags 0x403 0
+  }
+  GenericEntity {
+   ID "DF26F7D3332D2568"
+   components {
+    Hierarchy "{8FC5AB3F7CC812FD}" {
+    }
+    MeshObject "{37C887C7EBE11AE5}" {
+     Object "{021B42FDE52FF3C5}Assets/NDS_Schilder/Baukasten/NDS_Tafel_750x412_Schelle76.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 12
+    }
+    RigidBody "{875D2BFA74A23AE6}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{D4E94C8AEDC99A5E}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{C31FC8C93DB9EBBE}" {
+       m_ModelPrefabs {
+        "{021B42FDE52FF3C5}Assets/NDS_Schilder/Baukasten/NDS_Tafel_750x412_Schelle76.xob"
+       }
+       m_bUseMaterialsFromParent 1
+       m_fMass 3.4
+       m_eMaterialSoundType METAL_LIGHT
+      }
+      SCR_ParticleSpawnable "{2A68823ABF5A5048}" {
+       m_vOffsetPosition 0 0 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL
+    }
+    RplComponent "{1821BED5A5384C63}" {
+    }
+    NDS_VerfallComponent "{61F7BE12E7360157}" {
+     m_iZustand -1
+     m_sGebraucht "{597EEBE982E28ACF}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_750x412_Schelle76_1.xob"
+     m_sStark "{CBC7374071895AC4}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_750x412_Schelle76_2.xob"
+    }
+   }
+   coords 0 2.206 -0
+   Flags 0x403 0
+   {
+    GenericEntity {
+     ID "1D36F452C99B8336"
+     components {
+      Hierarchy "{BF884857A935EF71}" {
+      }
+      MeshObject "{08C5832590B5AD71}" {
+       Object "{4E8F708B8FADC28D}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_750x412.xob"
+       PixelSizeScale 12
+      }
+      NDS_SchildFlaecheComponent "{31D7EDD751F049D5}" {
+       m_iFlaeche 0
+       m_fBreite 750
+       m_fHoehe 412
+       m_fSichtweite 40
+       m_fAufloesung 1
+       m_fStauchung 0.73
+       m_bBleicht 0
+      }
+     }
+     coords 0 0 0.0473
+    }
+   }
+  }
+ }
+}

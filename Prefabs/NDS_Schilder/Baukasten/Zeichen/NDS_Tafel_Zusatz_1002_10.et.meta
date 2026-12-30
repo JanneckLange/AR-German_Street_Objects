@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{19D29F1A49F60798}Prefabs/NDS_Schilder/Baukasten/Zeichen/NDS_Tafel_Zusatz_1002_10.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

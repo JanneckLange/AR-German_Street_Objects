@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{81CF4E4972D480E4}Assets/NDS_Schilder/_Gemeinsam/NDS_Z_220_20.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,62 @@
+GenericEntity : "{E12A76FEDDD00C92}Prefabs/NDS_Schilder/Verkehrszeichen/NDS_Zeichen_220_Doppelt.et" {
+ ID "1ECAEC81EFC4F624"
+ components {
+  SCR_EditableEntityComponent "{FCBB934778D414A3}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5F8A12166B971A47}" {
+    Name "#NDS-EditableEntity_Zeichen_220_Doppelt_Gebraucht_Name"
+    m_Image "{19E3B4EEC7136DF1}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Zeichen_220_Doppelt.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{C96C61B470C46B09}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{D849E15BF1BD1007}" {
+     m_iParentID -1
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{57F15085B6652CA7}" {
+     m_iParentID 0
+     m_Mesh "{988A86F752B25316}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_60_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition -0 -0.3 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{6E512193806B689D}" {
+     m_iParentID 0
+     m_Mesh "{E47ACDA28B3682C8}Assets/NDS_Schilder/Baukasten/NDS_Tafel_800x300_Halb_Schelle60.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 2.15 -0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{B7D14CFFB10256F4}" {
+     m_iParentID 0
+     m_Mesh "{E47ACDA28B3682C8}Assets/NDS_Schilder/Baukasten/NDS_Tafel_800x300_Halb_Schelle60.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 2.15 -0
+     m_vAngles 0 180 0
+    }
+   }
+  }
+  RplComponent "{E52B2927B4006AD6}" {
+  }
+  NDS_VerfallComponent "{AEFD1A9E60BFA781}" {
+   m_iZustand 1
+  }
+ }
+}

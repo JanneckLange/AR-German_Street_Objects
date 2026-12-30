@@ -185,6 +185,12 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 	[Attribute("0.6", UIWidgets.EditBox, "Bildpunkte je mm. Kleiner spart Speicher, groesser ist aus der Naehe schaerfer", params: "0.1 2 0.05", category: "Schild (Technik)")]
 	protected float m_fAufloesung;
 
+	[Attribute("1", UIWidgets.EditBox, "Schmalere Schrift: auf diese Breite wird die Schrift gestaucht (1 = Mittelschrift, 0.73 = so schmal wie die Engschrift). Die Textur wird dafuer breiter, alles andere bleibt gleich", params: "0.4 1 0.01", category: "Schild (Technik)")]
+	protected float m_fStauchung;
+
+	[Attribute("1", UIWidgets.CheckBox, "Stark verwittert: heller Schleier ueber dem Bild. Aus bei Schildern, deren Verfall ganz als Decal davor liegt (Verkehrszeichen)", category: "Schild (Technik)")]
+	protected bool m_bBleicht;
+
 	[Attribute("120", UIWidgets.EditBox, "Bis zu dieser Entfernung in m wird der Inhalt gezeichnet", params: "5 1000 5", category: "Schild (Technik)")]
 	protected float m_fSichtweite;
 
@@ -427,7 +433,7 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 	//! Stark verwittert: die Folie ist ausgebleicht, das Bild wird gedaempft gezeichnet
 	protected bool IstBleich(IEntity owner)
 	{
-		return m_bBleich || NDS_VerfallComponent.ZustandAn(owner.GetParent()) == NDS_EVerfall.STARK_VERWITTERT;
+		return m_bBleicht && (m_bBleich || NDS_VerfallComponent.ZustandAn(owner.GetParent()) == NDS_EVerfall.STARK_VERWITTERT);
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -444,6 +450,16 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 		}
 
 		return null;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Flaechen aus aelteren Karten kennen das Feld nicht oder tragen 0
+	protected float GetStauchung()
+	{
+		if (m_fStauchung <= 0)
+			return 1;
+
+		return Math.Clamp(m_fStauchung, 0.4, 1);
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -464,6 +480,7 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 
 		z.m_fBreite = m_fBreite;
 		z.m_fHoehe = m_fHoehe;
+		z.m_fStauchung = GetStauchung();
 		array<float> ecken = {0, 0, m_fBreite, 0, m_fBreite, m_fHoehe, 0, m_fHoehe};
 		array<int> dreiecke = {0, 1, 2, 0, 2, 3};
 		z.Dreiecke(ecken, dreiecke, grund);
@@ -540,7 +557,7 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 		m_Zeichner.m_wInhalt = m_wRahmen.FindAnyWidget("Inhalt");
 		m_Zeichner.m_fPixel = m_fAufloesung;
 		m_Zeichner.m_fEinheit = flaeche.DPIUnscale(m_fAufloesung);
-		FrameSlot.SetSize(m_wTextur, m_fBreite * m_Zeichner.m_fEinheit, m_fHoehe * m_Zeichner.m_fEinheit);
+		FrameSlot.SetSize(m_wTextur, m_fBreite / GetStauchung() * m_Zeichner.m_fEinheit, m_fHoehe * m_Zeichner.m_fEinheit);
 
 		ZeichneAlles(owner, m_Zeichner);
 		m_wTextur.SetRenderTarget(owner);

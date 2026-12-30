@@ -1,0 +1,80 @@
+GenericEntity {
+ ID "00C0FA4E47EF1AF1"
+ components {
+  Hierarchy "{797B3BBCBFB06F92}" {
+  }
+  MeshObject "{C9841C9DFC2967CA}" {
+   Object "{021B42FDE52FF3C5}Assets/NDS_Schilder/Baukasten/NDS_Tafel_750x412_Schelle76.xob"
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 12
+  }
+  RigidBody "{E84969414B10CD04}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{FCB145C9AA2BB29E}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 200
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{FE22F0EAB50DE15D}" {
+     m_ModelPrefabs {
+      "{021B42FDE52FF3C5}Assets/NDS_Schilder/Baukasten/NDS_Tafel_750x412_Schelle76.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 3.4
+     m_eMaterialSoundType METAL_LIGHT
+    }
+    SCR_ParticleSpawnable "{1F4952057079F752}" {
+     m_vOffsetPosition 0 0 0
+     m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+    }
+   }
+   m_eMaterialSoundType BREAK_METAL
+  }
+  RplComponent "{8903C31998882EBE}" {
+  }
+  NDS_VerfallComponent "{04855EF8538C78E5}" {
+   m_iZustand 0
+   m_sGebraucht "{597EEBE982E28ACF}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_750x412_Schelle76_1.xob"
+   m_sStark "{CBC7374071895AC4}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_750x412_Schelle76_2.xob"
+  }
+  NDS_ZusatzzahlComponent "{B88AA21C62E810DC}" {
+   m_sText "500 m"
+   m_fBreite 750
+   m_fHoehe 412
+   m_bPfeile 1
+  }
+ }
+ Flags 0x403 0
+ {
+  GenericEntity {
+   ID "837D9A6E35E5A81F"
+   components {
+    Hierarchy "{5D26BFADACB485E4}" {
+    }
+    MeshObject "{1B9B574D5C23067A}" {
+     Object "{4E8F708B8FADC28D}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_750x412.xob"
+     PixelSizeScale 12
+    }
+    NDS_SchildFlaecheComponent "{B4E0A6CD0876913A}" {
+     m_iFlaeche 0
+     m_fBreite 750
+     m_fHoehe 412
+     m_fSichtweite 40
+     m_fAufloesung 1
+     m_fStauchung 0.73
+     m_bBleicht 0
+    }
+   }
+   coords 0 0 0.0473
+  }
+ }
+}

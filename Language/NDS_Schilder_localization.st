@@ -212,6 +212,18 @@ StringTable {
    Target_de_de "Stoppschild (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{E21C08C549108026}" {
+   Id "NDS-EditableEntity_Zeichen_220_Doppelt_Gebraucht_Name"
+   Target_en_us "One-Way Street, Double-Sided, Used (NDS)"
+   Target_de_de "Einbahnstraße doppelseitig gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{AECA8B9D8BF96A2B}" {
+   Id "NDS-EditableEntity_Zeichen_220_Doppelt_Name"
+   Target_en_us "One-Way Street, Double-Sided (NDS)"
+   Target_de_de "Einbahnstraße doppelseitig (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{1051A64E8B6ED2F9}" {
    Id "NDS-EditableEntity_Zeichen_274_100_D750_Gebraucht_Name"
    Target_en_us "Speed Limit 100, Used (NDS)"
@@ -258,6 +270,18 @@ StringTable {
    Id "NDS-EditableEntity_Zeichen_274_60_D600_Name"
    Target_en_us "Speed Limit 60 (NDS)"
    Target_de_de "Tempo 60 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{BB9B9B17464AEBD9}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_1001_30_D750_Gebraucht_Name"
+   Target_en_us "Speed Limit 70, for 500 m, Used (NDS)"
+   Target_de_de "Tempo 70 auf 500 m gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{7B6B8CCE1193D893}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_1001_30_D750_Name"
+   Target_en_us "Speed Limit 70, for 500 m (NDS)"
+   Target_de_de "Tempo 70 auf 500 m (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{EAA4B75BA7F1C948}" {
@@ -414,6 +438,18 @@ StringTable {
    Id "NDS-EditableEntity_Zeichen_301_Name"
    Target_en_us "Priority at Next Junction (NDS)"
    Target_de_de "Vorfahrt (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{B928259326ADFF8B}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_10_Gebraucht_Name"
+   Target_en_us "Priority Road, Turns Left, Used (NDS)"
+   Target_de_de "Vorfahrtstraße, knickt nach links ab gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{969FDD189235A819}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_10_Name"
+   Target_en_us "Priority Road, Turns Left (NDS)"
+   Target_de_de "Vorfahrtstraße, knickt nach links ab (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{38B2A708B01D78D0}" {

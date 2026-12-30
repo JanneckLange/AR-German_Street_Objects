@@ -16,6 +16,7 @@ class NDS_SchildZeichner
 {
 	float m_fBreite;	//!< Schildflaeche in Millimetern
 	float m_fHoehe;
+	float m_fStauchung = 1;	//!< so breit wird die Schrift im Verhaeltnis zur Mittelschrift
 
 	void Dreiecke(notnull array<float> punkte, notnull array<int> ecken, notnull Color farbe);
 	void Text(string text, float x, float y, float schrifthoehe, float breite, NDS_ESchildAusrichtung ausrichtung, float drehung, notnull Color farbe);
@@ -62,8 +63,12 @@ class NDS_SchildTexturZeichner : NDS_SchildZeichner
 		befehl.m_iColor = Farbe(farbe).PackToInt();
 		befehl.m_Indices = ecken;
 		befehl.m_Vertices = {};
-		foreach (float p : punkte)
-			befehl.m_Vertices.Insert(p * m_fPixel);
+		int n = punkte.Count();
+		for (int i = 0; i < n; i += 2)
+		{
+			befehl.m_Vertices.Insert(punkte[i] * m_fPixel / m_fStauchung);
+			befehl.m_Vertices.Insert(punkte[i + 1] * m_fPixel);
+		}
 
 		array<ref CanvasWidgetCommand> liste = {};
 		liste.Insert(befehl);
@@ -81,8 +86,8 @@ class NDS_SchildTexturZeichner : NDS_SchildZeichner
 		float groesse = schrifthoehe / GROSSBUCHSTABE * m_fEinheit;
 		FrameSlot.SetAnchor(feld, 0, 0);
 		FrameSlot.SetAlignment(feld, 0.5 * ausrichtung, 0.5);
-		FrameSlot.SetSize(feld, breite * m_fEinheit, groesse * 1.5);
-		FrameSlot.SetPos(feld, x * m_fEinheit, y * m_fEinheit);
+		FrameSlot.SetSize(feld, breite * m_fEinheit / m_fStauchung, groesse * 1.5);
+		FrameSlot.SetPos(feld, x * m_fEinheit / m_fStauchung, y * m_fEinheit);
 		feld.SetDesiredFontSize(groesse);
 		feld.SetMinFontSize(groesse * 0.35);
 		feld.SetColor(Farbe(farbe));
@@ -109,8 +114,8 @@ class NDS_SchildTexturZeichner : NDS_SchildZeichner
 		bild.SetImage(0);
 		FrameSlot.SetAnchor(bild, 0, 0);
 		FrameSlot.SetAlignment(bild, 0.5, 0.5);
-		FrameSlot.SetSize(bild, breite * m_fEinheit, hoehe * m_fEinheit);
-		FrameSlot.SetPos(bild, x * m_fEinheit, y * m_fEinheit);
+		FrameSlot.SetSize(bild, breite * m_fEinheit / m_fStauchung, hoehe * m_fEinheit);
+		FrameSlot.SetPos(bild, x * m_fEinheit / m_fStauchung, y * m_fEinheit);
 		bild.SetPivot(0.5, 0.5);
 		bild.SetRotation(drehung);
 	}
@@ -346,7 +351,7 @@ class NDS_SchildText : NDS_SchildElement
 	//! Verkleinerung, die dieser Text braucht, damit er in seine Breite passt (1 = passt)
 	float GetBedarf(notnull NDS_SchildZeichner z)
 	{
-		float soll = NDS_SchildSchrift.Breite(GetAnzeige(), m_fSchrifthoehe);
+		float soll = NDS_SchildSchrift.Breite(GetAnzeige(), m_fSchrifthoehe) * z.m_fStauchung;
 		float platz = GetBreite(z) * 0.98;
 		if (soll <= platz || soll <= 0)
 			return 1;
