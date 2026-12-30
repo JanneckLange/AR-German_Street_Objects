@@ -65,8 +65,8 @@ GenericEntity {
      m_sStark "{8D01964CB45D0B61}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_2.xob"
      m_sGebrauchtBruch "{9ED61299A7D16BE0}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_1.xob"
      m_sStarkBruch "{88910BC34E2E8CDA}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_2.xob"
-     m_sGebrauchtStumpf "{49E8AECDD0E9074F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_1.xob"
-     m_sStarkStumpf "{80F0A2F279B5AF7C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_2.xob"
+     m_sGebrauchtStumpf "{D69102578F6F9F93}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_T100_1.xob"
+     m_sStarkStumpf "{BE244D5AD7E92323}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_T100_2.xob"
      m_fGelaende 0.1
     }
    }
@@ -128,8 +128,8 @@ GenericEntity {
      m_sStark "{8D01964CB45D0B61}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_2.xob"
      m_sGebrauchtBruch "{9ED61299A7D16BE0}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_1.xob"
      m_sStarkBruch "{88910BC34E2E8CDA}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_2.xob"
-     m_sGebrauchtStumpf "{49E8AECDD0E9074F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_1.xob"
-     m_sStarkStumpf "{80F0A2F279B5AF7C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_2.xob"
+     m_sGebrauchtStumpf "{D69102578F6F9F93}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_T100_1.xob"
+     m_sStarkStumpf "{BE244D5AD7E92323}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_T100_2.xob"
      m_fGelaende 0.1
     }
    }
