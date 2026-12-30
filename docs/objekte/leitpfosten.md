@@ -113,14 +113,19 @@ die Tafeln vertauschen.
 
 ![Leitpfosten von nahem: Wildwarner, Stationszeichen und gelbe Rückstrahler](../bilder/leitpfosten/station_nah.jpg)
 
-| Aufgabe | neu | gebraucht |
+Es gibt einen Leitpfosten in vier Ausführungen und drei Verfallsstufen:
+
+| Ausführung | Verfallsstufe | Prefab |
 |---|---|---|
-| Strecke | `NDS_Leitpfosten_Neu` | `NDS_Leitpfosten_Gebraucht` |
-| Einmündung, gelb | `NDS_Leitpfosten_Neu_Gelb` | `NDS_Leitpfosten_Gebraucht_Gelb` |
-| Stationszeichen | `NDS_Leitpfosten_Neu_Station` | `NDS_Leitpfosten_Gebraucht_Station` |
-| Wildwarner | `NDS_Leitpfosten_Neu_Wildwarner` | `NDS_Leitpfosten_Gebraucht_Wildwarner` |
-| umgeknickt | | `NDS_Leitpfosten_Gebraucht_Geknickt` |
-| Generator | `NDS_PG_Leitpfosten_Neu` | `NDS_PG_Leitpfosten_Gebraucht` |
+| Strecke | neu<br>gebraucht<br>umgeknickt | `NDS_Leitpfosten_Neu`<br>`NDS_Leitpfosten_Gebraucht`<br>`NDS_Leitpfosten_Gebraucht_Geknickt` |
+| Einmündung, gelb | neu<br>gebraucht | `NDS_Leitpfosten_Neu_Gelb`<br>`NDS_Leitpfosten_Gebraucht_Gelb` |
+| Stationszeichen | neu<br>gebraucht | `NDS_Leitpfosten_Neu_Station`<br>`NDS_Leitpfosten_Gebraucht_Station` |
+| Wildwarner | neu<br>gebraucht | `NDS_Leitpfosten_Neu_Wildwarner`<br>`NDS_Leitpfosten_Gebraucht_Wildwarner` |
+| Generator | neu<br>gebraucht | `NDS_PG_Leitpfosten_Neu`<br>`NDS_PG_Leitpfosten_Gebraucht` |
+
+- **Neu und gebraucht** sind dasselbe Modell. Gebraucht hat eine Oberfläche mit Schmutz, Kratzern und trüben Rückstrahlern, dazu grünen Belag als Decal.
+- **Umgeknickt** ist ein eigenes Modell, weil sich die Form ändert. Oberfläche und Belag sind die der Stufe gebraucht.
+- Neu und gebraucht haben dieselben Maße und werden nach denselben Regeln aufgestellt.
 
 Neue Pfosten passen an frisch ausgebaute Bundesstraßen, gebrauchte an ältere Landes- und Kreisstraßen. Der umgeknickte ist eine Ausnahme: höchstens einer auf einige Kilometer
 (geschätzt).
