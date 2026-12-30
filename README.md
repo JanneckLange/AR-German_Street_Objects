@@ -7,6 +7,8 @@ sind im World Editor einstellbar. Ab Werk stehen Platzhalter darin (Musterdorf, 
 
 Dieses Repository ist die Mod: Es wird mit der `addon.gproj` in den Arma Reforger Tools geöffnet.
 
+**Workshop:** [NDS Schilder im Arma Reforger Workshop](https://reforger.armaplatform.com/workshop/FA8FB859F5AA3879)
+
 Geprüft ist der Stand im Spielmodus der Workbench, nicht im veröffentlichten Spiel, im Mehrspieler oder auf einem Dedicated Server.
 
 ## Doku
