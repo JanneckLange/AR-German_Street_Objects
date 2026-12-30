@@ -1,0 +1,138 @@
+GenericEntity {
+ ID "C93411979B5342AF"
+ components {
+  Hierarchy "{4C5D8451BAA0FDB0}" {
+  }
+  NDS_VerfallComponent "{EF8AFA4C17668D76}" {
+   m_iZustand 0
+  }
+  NDS_VerbundComponent "{760B069CE3727353}" {
+  }
+ }
+ {
+  GenericEntity {
+   ID "48BB6D75CF479B0B"
+   components {
+    Hierarchy "{390BB88D2F48B029}" {
+    }
+    MeshObject "{B7A83368DBB3ABBC}" {
+     Object "{988A86F752B25316}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_60_3500.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 3.4
+    }
+    RigidBody "{EAE1213BF6291917}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{5F64E665B379554E}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{67C8E351C8B4BF5B}" {
+       m_ModelPrefabs {
+        "{C884A6124E2F30D2}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_60_3500_dbr.xob"
+       }
+       m_fMass 7
+       m_eMaterialSoundType METAL_POLE
+      }
+      SCR_ParticleSpawnable "{67217852B0A04DD2}" {
+       m_vOffsetPosition 0 1 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_bDeleteAfterFinalPhase 0
+     m_aDamagePhases {
+      SCR_DamagePhaseData "{F783A59BDEFB2AFE}" {
+       m_fPhaseHealth 1000
+       m_PhaseModel "{ACB7780CED71EA54}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_60_3500_dst.xob"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL_POLE
+    }
+    RplComponent "{588748432F21F055}" {
+    }
+    NDS_VerfallComponent "{749C56877C165987}" {
+     m_iZustand -1
+     m_sGebraucht "{FA2D83E08AAB792E}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_1.xob"
+     m_sStark "{105A89F103542F9E}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_2.xob"
+     m_sGebrauchtBruch "{3BBCD3ECBAE33639}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_oben_1.xob"
+     m_sStarkBruch "{4CBA7F774BD11A1C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_oben_2.xob"
+     m_sGebrauchtStumpf "{B71719373321B4EB}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_Stumpf_1.xob"
+     m_sStarkStumpf "{494E16592A681C50}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_Stumpf_2.xob"
+     m_fGelaende -0
+    }
+   }
+   coords -0 0 0
+   Flags 0x403 0
+  }
+  GenericEntity {
+   ID "DA1E39E591FDBE5A"
+   components {
+    Hierarchy "{1A4F85C83896BFFD}" {
+    }
+    MeshObject "{1D96FBBEE0C4DBBB}" {
+     Object "{5CA5CE4447704E2F}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Ronde_600_Schelle60.xob"
+     Materials {
+      MaterialAssignClass "{E493F0BCCADB3FEB}" {
+       SourceMaterial "NDS_Z_274_70"
+       AssignedMaterial "{6568474E0F2366FE}Assets/NDS_Schilder/_Gemeinsam/NDS_Z_278_50.emat"
+      }
+     }
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 12
+    }
+    RigidBody "{3EC34A54B0543C8B}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{9279DC48D91FB583}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{23E852DF58E75FE8}" {
+       m_ModelPrefabs {
+        "{5CA5CE4447704E2F}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Ronde_600_Schelle60.xob"
+       }
+       m_bUseMaterialsFromParent 1
+       m_fMass 3.7
+       m_eMaterialSoundType METAL_LIGHT
+      }
+      SCR_ParticleSpawnable "{0DA2F1F15B407783}" {
+       m_vOffsetPosition 0 0 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL
+    }
+    RplComponent "{3AFD301409A51A1A}" {
+    }
+    NDS_VerfallComponent "{728BA533E694FFEB}" {
+     m_iZustand -1
+     m_sGebraucht "{650048E8369F58E6}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_600_Schelle60_1.xob"
+     m_sStark "{655C0B333E3DAE81}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_600_Schelle60_2.xob"
+     m_iMuster 0
+     m_sGebraucht2 "{CE6E3C147791A17E}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_600_Schelle60_B_1.xob"
+     m_sStark2 "{D18B765566F05551}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_600_Schelle60_B_2.xob"
+    }
+   }
+   coords 0 2.3 -0
+   Flags 0x403 0
+  }
+ }
+}

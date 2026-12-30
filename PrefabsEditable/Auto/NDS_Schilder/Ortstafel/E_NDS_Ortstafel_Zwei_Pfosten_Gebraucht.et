@@ -1,0 +1,71 @@
+GenericEntity : "{20DA6E94BD164B9C}Prefabs/NDS_Schilder/Ortstafel/NDS_Ortstafel_Zwei_Pfosten.et" {
+ ID "569199E0BCCF420E"
+ components {
+  SCR_EditableEntityComponent "{0CA9FA16A73E658A}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{165F1EC288E728B6}" {
+    Name "#NDS-EditableEntity_Ortstafel_Zwei_Pfosten_Gebraucht_Name"
+    m_Image "{39F267510A3515CD}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Ortstafel_Zwei_Pfosten.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{CEA0BDBED707FBDD}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{B7BFA5FCD811CE75}" {
+     m_iParentID -1
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{CD948F259EE00D2F}" {
+     m_iParentID 0
+     m_Mesh "{988A86F752B25316}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_60_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0.3 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{91D71E62B6D6DDAE}" {
+     m_iParentID 0
+     m_Mesh "{988A86F752B25316}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_60_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition -0.3 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{DD7C61AABDFDF822}" {
+     m_iParentID 0
+     m_Mesh "{DD78ACC8B5495255}Assets/NDS_Schilder/Baukasten/NDS_Tafel_900x600_Randprofil_Klemme60.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 2.3 -0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{5820969DCBAF96F7}" {
+     m_iParentID 0
+     m_Mesh "{DD78ACC8B5495255}Assets/NDS_Schilder/Baukasten/NDS_Tafel_900x600_Randprofil_Klemme60.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 2.3 -0
+     m_vAngles 0 180 0
+    }
+   }
+  }
+  RplComponent "{006B35452967FBCD}" {
+  }
+  NDS_VerfallComponent "{39901914513043B5}" {
+   m_iZustand 1
+  }
+ }
+}

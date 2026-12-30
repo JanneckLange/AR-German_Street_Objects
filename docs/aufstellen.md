@@ -1,7 +1,7 @@
 # Aufstellen: alle Felder
 
-Wo die Objekte an der Straße stehen, erklären die Seiten [Ortstafeln](objekte/ortstafeln.md), [Wegweiser](objekte/wegweiser.md) und
-[Leitpfosten](objekte/leitpfosten.md). Hier steht, was sich an ihnen einstellen lässt.
+Wo die Objekte an der Straße stehen, erklären die Seiten [Ortstafeln](objekte/ortstafeln.md), [Wegweiser](objekte/wegweiser.md),
+[Verkehrszeichen](objekte/verkehrszeichen.md) und [Leitpfosten](objekte/leitpfosten.md). Hier steht, was sich an ihnen einstellen lässt.
 
 ## Drehung
 
@@ -12,6 +12,17 @@ Wo die Objekte an der Straße stehen, erklären die Seiten [Ortstafeln](objekte/
 | Leitpfosten am linken Rand | Fahrtrichtung |
 
 Fahrtrichtung: Norden 0, Osten 90, Süden 180, Westen 270 Grad.
+
+## Zustand der Schilder
+
+Baustein `NDS_VerfallComponent` an Ortstafeln, Wegweisern und Verkehrszeichen. An der Aufstellung selbst gilt er für das ganze Schild.
+
+| Feld | Bedeutung | ab Werk |
+|---|---|---|
+| Zustand | SAUBER, GEBRAUCHT oder STARK_VERWITTERT. An einer einzelnen Tafel oder einem Pfosten heißt WIE_DAS_SCHILD: Es gilt der Zustand der Aufstellung | SAUBER an der Aufstellung, WIE_DAS_SCHILD an den Teilen |
+| Muster | nur an runden Tafeln: welches von zwei Schmutzmustern erscheint. NACH_STANDORT wählt selbst, MUSTER_1 und MUSTER_2 legen es fest | NACH_STANDORT |
+
+Leitpfosten haben dieses Feld nicht: Neu und gebraucht sind dort eigene Prefabs.
 
 ## Texte der Schilder
 

@@ -1,0 +1,50 @@
+GenericEntity : "{E29E2126E09FAE6D}Prefabs/NDS_Schilder/Verkehrszeichen/NDS_Zeichen_274_80_D750.et" {
+ ID "D78519093C25E9FA"
+ components {
+  SCR_EditableEntityComponent "{9695B22C7D2E2A2B}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{F5866546C06CF945}" {
+    Name "#NDS-EditableEntity_Zeichen_274_80_D750_Name"
+    m_Image "{8C66160CF1F17A9F}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Zeichen_274_80_D750.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{87812E492A170DA7}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{48E88DCBB641C466}" {
+     m_iParentID -1
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{5757A65BD6BA2C84}" {
+     m_iParentID 0
+     m_Mesh "{8C7DB2BAC1A18501}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_4500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition -0 -0.8 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{3D03F3710C0E25F6}" {
+     m_iParentID 0
+     m_Mesh "{ABE7B48FF5211197}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Ronde_750_Schelle76.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 2.375 -0
+     m_vAngles 0 0 0
+    }
+   }
+  }
+  RplComponent "{9CF114AEDDB45DCE}" {
+  }
+ }
+}

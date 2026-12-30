@@ -39,7 +39,7 @@ Heißt der Kreis wie der Ort, bleibt die zweite Zeile leer.
 
 ![Schnitt mit Höhen und Abständen](../bilder/ortstafeln/schnitt.svg)
 
-Die Höhen stecken schon im Prefab: Auf den Boden setzen genügt. Die gestrichelten Teile stehen im Boden.
+Die Höhen stecken schon im Prefab: Auf den Boden setzen genügt.
 
 ![Ortseingang aus Fahrersicht: Ortstafel rechts vor den ersten Häusern, davor die letzten Leitpfosten](../bilder/ortstafeln/strasse_ortseingang.jpg)
 
@@ -61,7 +61,8 @@ Testaufstellung auf einer Karte des Spiels, mit den voreingestellten Texten.
 3. Die Entity wählen und am Baustein `NDS_OrtstafelComponent` die Texte eintragen: Ortsname, Zusatz, nächster Ort, Entfernung.
 4. Den Pfeil auf der Rückseite einstellen: 0 = geradeaus, 90 = rechts, -90 = links. Ohne Pfeil das Häkchen entfernen.
 5. Am anderen Ende des Ortes dasselbe mit dem dortigen Nachbarort.
-6. Im Spielmodus ansehen: Der World Editor zeigt nur eine Vorschau in Prüfschrift, und zwar von vorn und bis 50 m Entfernung. Sonst ist die Tafel dort schwarz.
+6. Alter einstellen: Feld `Zustand` am Baustein `NDS_VerfallComponent` der Aufstellung auf SAUBER, GEBRAUCHT oder STARK_VERWITTERT. An alte Dorfstraßen passen gebrauchte Tafeln (geschätzt).
+7. Im Spielmodus ansehen: Der World Editor zeigt nur eine Vorschau in Prüfschrift, und zwar von vorn und bis 50 m Entfernung. Sonst ist die Tafel dort schwarz.
 
 ![World Editor: Ortstafel gewählt, rechts der Baustein mit seinen Textfeldern, in der Ansicht die Vorschau in Prüfschrift](../bilder/ortstafeln/editor.jpg)
 

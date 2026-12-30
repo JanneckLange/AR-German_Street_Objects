@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B64550C04BD054BE}PrefabsEditable/Auto/NDS_Schilder/Verkehrszeichen/E_NDS_Zeichen_274_50_D600.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

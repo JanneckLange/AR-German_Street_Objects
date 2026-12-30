@@ -1,0 +1,62 @@
+GenericEntity : "{50C8D0292069658D}Prefabs/NDS_Schilder/Wegweiser/NDS_Pfeilwegweiser_Bundesstrasse_Links.et" {
+ ID "6B28D275B44DC0B7"
+ components {
+  SCR_EditableEntityComponent "{6733211FA32F5197}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{A8BBAD1C6D873406}" {
+    Name "#NDS-EditableEntity_Pfeilwegweiser_Bundesstrasse_Links_Gebraucht_Name"
+    m_Image "{A35643001E3CEFDE}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Pfeilwegweiser_Bundesstrasse_Links.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{BFA450CC004BCF16}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{1C4936CB8585EC15}" {
+     m_iParentID -1
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{8862FB03A70350D6}" {
+     m_iParentID 0
+     m_Mesh "{C0794E6D22CD9E60}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0.45 -0.1 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{D9ABEE189B5AEDD0}" {
+     m_iParentID 0
+     m_Mesh "{C0794E6D22CD9E60}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_3500.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition -0.45 -0.1 0
+     m_vAngles 0 0 0
+    }
+    SCR_BasePreviewEntry "{538695EFA947660F}" {
+     m_iParentID 0
+     m_Mesh "{4000B39742F2788C}Assets/NDS_Schilder/Baukasten/NDS_Tafel_2500x450_Pfeil_Links_Klemme76.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0.15 2.225 -0
+     m_vAngles 0 0 0
+    }
+   }
+  }
+  RplComponent "{D599964C078570BA}" {
+  }
+  NDS_VerfallComponent "{DCE397BAFCDFFFC8}" {
+   m_iZustand 1
+  }
+ }
+}

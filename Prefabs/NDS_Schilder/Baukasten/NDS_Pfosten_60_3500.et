@@ -48,6 +48,16 @@ GenericEntity {
   }
   RplComponent "{C67FA81A88B4BF89}" {
   }
+  NDS_VerfallComponent "{5D6DC0D9BC419ABF}" {
+   m_iZustand 0
+   m_sGebraucht "{FA2D83E08AAB792E}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_1.xob"
+   m_sStark "{105A89F103542F9E}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_2.xob"
+   m_sGebrauchtBruch "{3BBCD3ECBAE33639}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_oben_1.xob"
+   m_sStarkBruch "{4CBA7F774BD11A1C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2650_oben_2.xob"
+   m_sGebrauchtStumpf "{B71719373321B4EB}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_Stumpf_1.xob"
+   m_sStarkStumpf "{494E16592A681C50}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_Stumpf_2.xob"
+   m_fGelaende 0
+  }
  }
  Flags 0x403 0
 }

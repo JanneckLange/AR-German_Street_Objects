@@ -56,6 +56,12 @@ StringTable {
    Target_de_de "Leitpfosten Wildwarner neu (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{982035B2AC725F61}" {
+   Id "NDS-EditableEntity_Nummernschild_Gebraucht_Name"
+   Target_en_us "Road Number Sign, Used (NDS)"
+   Target_de_de "Nummernschild Bundesstr. gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{1277E072AAE2EBB2}" {
    Id "NDS-EditableEntity_Nummernschild_Name"
    Target_en_us "Road Number Sign (NDS)"
@@ -74,16 +80,34 @@ StringTable {
    Target_de_de "Ortsschild Einzelpfosten (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{8BCF01CCE1D4CD24}" {
+   Id "NDS-EditableEntity_Ortstafel_Rohrrahmen_Gebraucht_Name"
+   Target_en_us "Town Sign, Tube Frame, Used (NDS)"
+   Target_de_de "Ortsschild Rohrrahmen gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{8426575605C62D7E}" {
    Id "NDS-EditableEntity_Ortstafel_Rohrrahmen_Name"
    Target_en_us "Town Sign, Tube Frame (NDS)"
    Target_de_de "Ortsschild Rohrrahmen (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{CE58375DDFECF23E}" {
+   Id "NDS-EditableEntity_Ortstafel_Zwei_Pfosten_Gebraucht_Name"
+   Target_en_us "Town Sign, Two Posts, Used (NDS)"
+   Target_de_de "Ortsschild zwei Pfosten gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{835DD003C5210278}" {
    Id "NDS-EditableEntity_Ortstafel_Zwei_Pfosten_Name"
    Target_en_us "Town Sign, Two Posts (NDS)"
    Target_de_de "Ortsschild zwei Pfosten (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3CB4AAFC6C71830C}" {
+   Id "NDS-EditableEntity_Pfeilwegweiser_Bundesstrasse_Links_Gebraucht_Name"
+   Target_en_us "Direction Sign, B-Road Left, Used (NDS)"
+   Target_de_de "Wegweiser Bundesstr. links gebraucht (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{F296741FAF1075C1}" {
@@ -104,10 +128,22 @@ StringTable {
    Target_de_de "Wegweiser Bundesstr. rechts (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{F0AAB7D37FB1E5E5}" {
+   Id "NDS-EditableEntity_Pfeilwegweiser_Doppelt_Gebraucht_Name"
+   Target_en_us "Direction Sign, Double, Used (NDS)"
+   Target_de_de "Wegweiser Pfeil doppelt gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{320AFC544A2ACECB}" {
    Id "NDS-EditableEntity_Pfeilwegweiser_Doppelt_Name"
    Target_en_us "Direction Sign, Double (NDS)"
    Target_de_de "Wegweiser Pfeil doppelt (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{7ED38CF53DB6B2D0}" {
+   Id "NDS-EditableEntity_Pfeilwegweiser_Links_Gebraucht_Name"
+   Target_en_us "Direction Sign, Left, Used (NDS)"
+   Target_de_de "Wegweiser Pfeil links gebraucht (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{552D116F7BBE4F17}" {
@@ -116,16 +152,136 @@ StringTable {
    Target_de_de "Wegweiser Pfeil links (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{B2AED3841C13E132}" {
+   Id "NDS-EditableEntity_Pfeilwegweiser_Rechts_Gebraucht_Name"
+   Target_en_us "Direction Sign, Right, Used (NDS)"
+   Target_de_de "Wegweiser Pfeil rechts gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{2AE90A415B6B4222}" {
    Id "NDS-EditableEntity_Pfeilwegweiser_Rechts_Name"
    Target_en_us "Direction Sign, Right (NDS)"
    Target_de_de "Wegweiser Pfeil rechts (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{B4BB098FC77E9E1F}" {
+   Id "NDS-EditableEntity_Vorwegweiser_Gebraucht_Name"
+   Target_en_us "Advance Direction Sign, Used (NDS)"
+   Target_de_de "Vorwegweiser Kreuzung gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{5A6D51EFE86FB62E}" {
    Id "NDS-EditableEntity_Vorwegweiser_Name"
    Target_en_us "Advance Direction Sign (NDS)"
    Target_de_de "Vorwegweiser Kreuzung (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{FFF7C43110A63F64}" {
+   Id "NDS-EditableEntity_Zeichen_102_Gebraucht_Name"
+   Target_en_us "Crossroads, Give Way to Right, Used (NDS)"
+   Target_de_de "Kreuzung, rechts vor links gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{9B492884A3FC536C}" {
+   Id "NDS-EditableEntity_Zeichen_102_Name"
+   Target_en_us "Crossroads, Give Way to Right (NDS)"
+   Target_de_de "Kreuzung, rechts vor links (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{AF7D78DD42706FFF}" {
+   Id "NDS-EditableEntity_Zeichen_205_Gebraucht_Name"
+   Target_en_us "Give Way, Used (NDS)"
+   Target_de_de "Vorfahrt gewähren gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{1FAB127A651C649F}" {
+   Id "NDS-EditableEntity_Zeichen_205_Name"
+   Target_en_us "Give Way (NDS)"
+   Target_de_de "Vorfahrt gewähren (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{705201150B6CB487}" {
+   Id "NDS-EditableEntity_Zeichen_206_Gebraucht_Name"
+   Target_en_us "Stop Sign, Used (NDS)"
+   Target_de_de "Stoppschild gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{5CE853A2131C9CBC}" {
+   Id "NDS-EditableEntity_Zeichen_206_Name"
+   Target_en_us "Stop Sign (NDS)"
+   Target_de_de "Stoppschild (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{1051A64E8B6ED2F9}" {
+   Id "NDS-EditableEntity_Zeichen_274_100_D750_Gebraucht_Name"
+   Target_en_us "Speed Limit 100, Used (NDS)"
+   Target_de_de "Tempo 100 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{BEE8B41A4A4E7DAF}" {
+   Id "NDS-EditableEntity_Zeichen_274_100_D750_Name"
+   Target_en_us "Speed Limit 100 (NDS)"
+   Target_de_de "Tempo 100 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{E61E06E7C2150C56}" {
+   Id "NDS-EditableEntity_Zeichen_274_30_D600_Gebraucht_Name"
+   Target_en_us "Speed Limit 30, Used (NDS)"
+   Target_de_de "Tempo 30 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{B48B5CB6503E3276}" {
+   Id "NDS-EditableEntity_Zeichen_274_30_D600_Name"
+   Target_en_us "Speed Limit 30 (NDS)"
+   Target_de_de "Tempo 30 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3B3C3F3DF01A2C71}" {
+   Id "NDS-EditableEntity_Zeichen_274_50_D600_Gebraucht_Name"
+   Target_en_us "Speed Limit 50, Used (NDS)"
+   Target_de_de "Tempo 50 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{C6E16FA3ABCCF3E0}" {
+   Id "NDS-EditableEntity_Zeichen_274_50_D600_Name"
+   Target_en_us "Speed Limit 50 (NDS)"
+   Target_de_de "Tempo 50 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{9A594111D2494CAB}" {
+   Id "NDS-EditableEntity_Zeichen_274_60_D600_Gebraucht_Name"
+   Target_en_us "Speed Limit 60, Used (NDS)"
+   Target_de_de "Tempo 60 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{E153E234B75E3661}" {
+   Id "NDS-EditableEntity_Zeichen_274_60_D600_Name"
+   Target_en_us "Speed Limit 60 (NDS)"
+   Target_de_de "Tempo 60 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{EAA4B75BA7F1C948}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_276_282_D750_Gebraucht_Name"
+   Target_en_us "Speed 70, No Overtaking, End on Back, Used (NDS)"
+   Target_de_de "Tempo 70, Überholverbot, hinten Ende gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{CC132A9C15721594}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_276_282_D750_Name"
+   Target_en_us "Speed 70, No Overtaking, End on Back (NDS)"
+   Target_de_de "Tempo 70, Überholverbot, hinten Ende (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{E3063BDABBD52882}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_276_D750_Gebraucht_Name"
+   Target_en_us "Speed Limit 70, No Overtaking, Used (NDS)"
+   Target_de_de "Tempo 70 mit Überholverbot gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{48D5F91C34EFC784}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_276_D750_Name"
+   Target_en_us "Speed Limit 70, No Overtaking (NDS)"
+   Target_de_de "Tempo 70 mit Überholverbot (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{25560472371BA84D}" {
@@ -138,6 +294,138 @@ StringTable {
    Id "NDS-EditableEntity_Zeichen_274_70_D750_Name"
    Target_en_us "Speed Limit 70 (NDS)"
    Target_de_de "Tempo 70 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{E8250BEF556B2A38}" {
+   Id "NDS-EditableEntity_Zeichen_274_80_D750_Gebraucht_Name"
+   Target_en_us "Speed Limit 80, Used (NDS)"
+   Target_de_de "Tempo 80 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{8DAE1A8929121ACF}" {
+   Id "NDS-EditableEntity_Zeichen_274_80_D750_Name"
+   Target_en_us "Speed Limit 80 (NDS)"
+   Target_de_de "Tempo 80 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{37612F3CCEBEBB8E}" {
+   Id "NDS-EditableEntity_Zeichen_276_D750_Gebraucht_Name"
+   Target_en_us "No Overtaking, Used (NDS)"
+   Target_de_de "Überholverbot gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{864F5C962A62FC33}" {
+   Id "NDS-EditableEntity_Zeichen_276_D750_Name"
+   Target_en_us "No Overtaking (NDS)"
+   Target_de_de "Überholverbot (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{4F1E69E58F1C7597}" {
+   Id "NDS-EditableEntity_Zeichen_277_D750_Gebraucht_Name"
+   Target_en_us "No Overtaking by Trucks, Used (NDS)"
+   Target_de_de "Überholverbot Lkw gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{6992F5FD224E8ADB}" {
+   Id "NDS-EditableEntity_Zeichen_277_D750_Name"
+   Target_en_us "No Overtaking by Trucks (NDS)"
+   Target_de_de "Überholverbot Lkw (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{BC622BA638272589}" {
+   Id "NDS-EditableEntity_Zeichen_278_50_D600_Gebraucht_Name"
+   Target_en_us "End of Speed Limit 50, Used (NDS)"
+   Target_de_de "Ende Tempo 50 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{D587A98A13CA6FCD}" {
+   Id "NDS-EditableEntity_Zeichen_278_50_D600_Name"
+   Target_en_us "End of Speed Limit 50 (NDS)"
+   Target_de_de "Ende Tempo 50 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{22B70F930B06FDF1}" {
+   Id "NDS-EditableEntity_Zeichen_278_70_D750_Gebraucht_Name"
+   Target_en_us "End of Speed Limit 70, Used (NDS)"
+   Target_de_de "Ende Tempo 70 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{459222751337AF0C}" {
+   Id "NDS-EditableEntity_Zeichen_278_70_D750_Name"
+   Target_en_us "End of Speed Limit 70 (NDS)"
+   Target_de_de "Ende Tempo 70 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3C36A62E0A8E9A2D}" {
+   Id "NDS-EditableEntity_Zeichen_278_80_D750_Gebraucht_Name"
+   Target_en_us "End of Speed Limit 80, Used (NDS)"
+   Target_de_de "Ende Tempo 80 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{27E166525FFD7915}" {
+   Id "NDS-EditableEntity_Zeichen_278_80_D750_Name"
+   Target_en_us "End of Speed Limit 80 (NDS)"
+   Target_de_de "Ende Tempo 80 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{D4FF58D59387F671}" {
+   Id "NDS-EditableEntity_Zeichen_280_D750_Gebraucht_Name"
+   Target_en_us "End of No Overtaking, Used (NDS)"
+   Target_de_de "Ende Überholverbot gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{1CDE252C6661E05B}" {
+   Id "NDS-EditableEntity_Zeichen_280_D750_Name"
+   Target_en_us "End of No Overtaking (NDS)"
+   Target_de_de "Ende Überholverbot (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{6149B18F56383175}" {
+   Id "NDS-EditableEntity_Zeichen_281_D750_Gebraucht_Name"
+   Target_en_us "End of No Overtaking by Trucks, Used (NDS)"
+   Target_de_de "Ende Überholverbot Lkw gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{B4EF37919803A0BB}" {
+   Id "NDS-EditableEntity_Zeichen_281_D750_Name"
+   Target_en_us "End of No Overtaking by Trucks (NDS)"
+   Target_de_de "Ende Überholverbot Lkw (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{9AD4641697C7A27F}" {
+   Id "NDS-EditableEntity_Zeichen_282_D750_Gebraucht_Name"
+   Target_en_us "End of All Restrictions, Used (NDS)"
+   Target_de_de "Ende aller Verbote gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{2015BFF3DC60B780}" {
+   Id "NDS-EditableEntity_Zeichen_282_D750_Name"
+   Target_en_us "End of All Restrictions (NDS)"
+   Target_de_de "Ende aller Verbote (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{85CB4F2ABFE5C475}" {
+   Id "NDS-EditableEntity_Zeichen_301_Gebraucht_Name"
+   Target_en_us "Priority at Next Junction, Used (NDS)"
+   Target_de_de "Vorfahrt gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{432C4EC3EB55450F}" {
+   Id "NDS-EditableEntity_Zeichen_301_Name"
+   Target_en_us "Priority at Next Junction (NDS)"
+   Target_de_de "Vorfahrt (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{38B2A708B01D78D0}" {
+   Id "NDS-EditableEntity_Zeichen_306_Gebraucht_Name"
+   Target_en_us "Priority Road, Used (NDS)"
+   Target_de_de "Vorfahrtstraße gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{1F9C20CE1F359342}" {
+   Id "NDS-EditableEntity_Zeichen_306_Name"
+   Target_en_us "Priority Road (NDS)"
+   Target_de_de "Vorfahrtstraße (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
  }

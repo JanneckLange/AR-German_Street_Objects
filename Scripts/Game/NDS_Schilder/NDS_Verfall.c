@@ -12,6 +12,14 @@ enum NDS_EVerfall
 	STARK_VERWITTERT = 2
 }
 
+//! Welcher Ausschnitt des Belagbilds auf der Tafel liegt (nur runde Zeichen haben zwei)
+enum NDS_EVerfallMuster
+{
+	NACH_STANDORT = 0,
+	MUSTER_1 = 1,
+	MUSTER_2 = 2
+}
+
 [ComponentEditorProps(category: "NDS_Schilder", description: "Zustand des Schilds: sauber, gebraucht oder stark verwittert")]
 class NDS_VerfallComponentClass : ScriptComponentClass
 {
@@ -22,11 +30,20 @@ class NDS_VerfallComponent : ScriptComponent
 	[Attribute("0", UIWidgets.ComboBox, "Zustand. An Tafel und Pfosten heisst WIE_DAS_SCHILD: es gilt der Zustand, der am ganzen Schild eingestellt ist", "", ParamEnumArray.FromEnum(NDS_EVerfall), category: "NDS_Schilder")]
 	protected int m_iZustand;
 
+	[Attribute("0", UIWidgets.ComboBox, "Muster des Belags an einer runden Tafel. NACH_STANDORT waehlt selbst; stehen zwei gleiche Schilder nebeneinander, hier von Hand verschieden einstellen", "", ParamEnumArray.FromEnum(NDS_EVerfallMuster), category: "NDS_Schilder")]
+	protected int m_iMuster;
+
 	[Attribute("", UIWidgets.ResourceNamePicker, "Decal-Netz fuer gebraucht", params: "xob", category: "NDS_Schilder (Technik)")]
 	protected ResourceName m_sGebraucht;
 
 	[Attribute("", UIWidgets.ResourceNamePicker, "Decal-Netz fuer stark verwittert", params: "xob", category: "NDS_Schilder (Technik)")]
 	protected ResourceName m_sStark;
+
+	[Attribute("", UIWidgets.ResourceNamePicker, "Decal-Netz fuer gebraucht, zweites Muster. Leer = es gibt nur eins", params: "xob", category: "NDS_Schilder (Technik)")]
+	protected ResourceName m_sGebraucht2;
+
+	[Attribute("", UIWidgets.ResourceNamePicker, "Decal-Netz fuer stark verwittert, zweites Muster. Leer = es gibt nur eins", params: "xob", category: "NDS_Schilder (Technik)")]
+	protected ResourceName m_sStark2;
 
 	[Attribute("", UIWidgets.ResourceNamePicker, "gebraucht: Teil, der mit dem Bruchstueck faellt. Leer = das ganze Netz", params: "xob", category: "NDS_Schilder (Technik)")]
 	protected ResourceName m_sGebrauchtBruch;
@@ -125,6 +142,18 @@ class NDS_VerfallComponent : ScriptComponent
 	}
 
 	//------------------------------------------------------------------------------------------------
+	//! Der Standort entscheidet, damit jeder Rechner dasselbe Muster waehlt
+	protected bool ZweitesMuster(notnull IEntity owner)
+	{
+		if (m_iMuster != NDS_EVerfallMuster.NACH_STANDORT)
+			return m_iMuster == NDS_EVerfallMuster.MUSTER_2;
+
+		vector ort = owner.GetOrigin();
+		int feld = Math.Floor(ort[0] / 3) + Math.Floor(ort[2] / 3);
+		return Math.AbsInt(feld) % 2 == 1;
+	}
+
+	//------------------------------------------------------------------------------------------------
 	protected void Baue()
 	{
 		IEntity owner = GetOwner();
@@ -136,12 +165,18 @@ class NDS_VerfallComponent : ScriptComponent
 		{
 			case NDS_EVerfall.GEBRAUCHT:
 				netz = m_sGebraucht;
+				if (!m_sGebraucht2.IsEmpty() && ZweitesMuster(owner))
+					netz = m_sGebraucht2;
+
 				bruch = m_sGebrauchtBruch;
 				stumpf = m_sGebrauchtStumpf;
 				break;
 
 			case NDS_EVerfall.STARK_VERWITTERT:
 				netz = m_sStark;
+				if (!m_sStark2.IsEmpty() && ZweitesMuster(owner))
+					netz = m_sStark2;
+
 				bruch = m_sStarkBruch;
 				stumpf = m_sStarkStumpf;
 				break;
@@ -216,7 +251,7 @@ class NDS_VerfallComponent : ScriptComponent
 	//------------------------------------------------------------------------------------------------
 	override bool _WB_OnKeyChanged(IEntity owner, BaseContainer src, string key, BaseContainerList ownerContainers, IEntity parent)
 	{
-		if (key == "m_iZustand" && GetGame() && !GetGame().InPlayMode())
+		if ((key == "m_iZustand" || key == "m_iMuster") && GetGame() && !GetGame().InPlayMode())
 			Auffrischen(owner);
 
 		return super._WB_OnKeyChanged(owner, src, key, ownerContainers, parent);

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E0372A5C6A6A3617}Prefabs/NDS_Schilder/Verkehrszeichen/NDS_Zeichen_274_80_D600.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

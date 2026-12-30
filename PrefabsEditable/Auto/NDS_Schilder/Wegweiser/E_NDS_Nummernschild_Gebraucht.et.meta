@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D79C7F42F8B4743A}PrefabsEditable/Auto/NDS_Schilder/Wegweiser/E_NDS_Nummernschild_Gebraucht.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -3,7 +3,10 @@ GenericEntity {
  components {
   Hierarchy "{FA62E4AF726B5D08}" {
   }
-  NDS_VerbundComponent "{2750B5E87917F679}" {
+  NDS_VerfallComponent "{2750B5E87917F679}" {
+   m_iZustand 0
+  }
+  NDS_VerbundComponent "{B8563977D644A635}" {
   }
  }
  {
@@ -181,6 +184,11 @@ GenericEntity {
      m_sNummer ""
      m_bRechts 1
      m_fBreite 2000
+    }
+    NDS_VerfallComponent "{B959AB1A555CFB5B}" {
+     m_iZustand -1
+     m_sGebraucht "{A3799120FEDF99CA}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2000x450_Pfeil_Rechts_1.xob"
+     m_sStark "{172AF88923A8505B}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2000x450_Pfeil_Rechts_2.xob"
     }
    }
    coords -0.15 2.225 -0

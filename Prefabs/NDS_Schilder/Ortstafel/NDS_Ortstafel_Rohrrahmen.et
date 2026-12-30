@@ -49,6 +49,15 @@ GenericEntity {
   }
   NDS_OrtstafelComponent "{F407CEEFC7D760A1}" {
   }
+  NDS_VerfallComponent "{3525E0A2994DCB09}" {
+   m_iZustand 0
+   m_sGebraucht "{2532A85453D4BF6E}Assets/NDS_Schilder/Verfall/NDS_Verfall_Ortstafel_Rohrrahmen_1.xob"
+   m_sGebrauchtBruch "{882B55135B726619}Assets/NDS_Schilder/Verfall/NDS_Verfall_Ortstafel_Rohrrahmen_oben_1.xob"
+   m_sGebrauchtStumpf "{27344F10169996E7}Assets/NDS_Schilder/Verfall/NDS_Verfall_Ortstafel_Rohrrahmen_Stumpf_1.xob"
+   m_sStark "{DBD267551CDF6C9B}Assets/NDS_Schilder/Verfall/NDS_Verfall_Ortstafel_Rohrrahmen_2.xob"
+   m_sStarkBruch "{C14B7193CB60B96E}Assets/NDS_Schilder/Verfall/NDS_Verfall_Ortstafel_Rohrrahmen_oben_2.xob"
+   m_sStarkStumpf "{4634264D7F75C092}Assets/NDS_Schilder/Verfall/NDS_Verfall_Ortstafel_Rohrrahmen_Stumpf_2.xob"
+  }
  }
  Flags 0x403 0
  {

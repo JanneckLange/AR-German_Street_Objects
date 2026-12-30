@@ -42,6 +42,11 @@ GenericEntity {
   }
   NDS_VorwegweiserComponent "{6859E9B8CF2567B6}" {
   }
+  NDS_VerfallComponent "{7F0A92E48DEAC8FA}" {
+   m_iZustand 0
+   m_sGebraucht "{29FAF8A423F9FD5B}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2750x1500_1.xob"
+   m_sStark "{E95005B4190646FA}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2750x1500_2.xob"
+  }
  }
  Flags 0x403 0
  {

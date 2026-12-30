@@ -1,5 +1,5 @@
 MatPBRBasic {
- Color 1.26353 0.85637 0 1
+ Color 0.845258 0.572882 0 1
  MetalnessScale 0
  RoughnessScale 0.42
  BCRMap "{6390F3AA091C74E1}Assets/_SharedData/Metal/ST_MetalPaint_Mate_1m_BCR.edds"

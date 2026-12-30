@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Lageplan: Kreisstraße mündet in eine Bundesstraße, Standorte der Verkehrszeichen" font-family="Segoe UI, Arial, sans-serif"><title>Lageplan: Kreisstraße mündet in eine Bundesstraße, Standorte der Verkehrszeichen</title>
+<rect x="0" y="0" width="1000" height="560" fill="#f6f6f1" rx="10"/>
+<text x="20" y="28" font-size="17" fill="#22262a" text-anchor="start" font-weight="700">Kreisstraße mündet in Bundesstraße, Tempo 70 am Knoten (Abstände gekürzt)</text>
+<rect x="0" y="40" width="1000" height="320" fill="#d5e0c0" />
+<path d="M420 217 Q470 217 470 280 V360 H530 V280 Q530 217 580 217 Z" fill="#7f8388" />
+<rect x="0" y="162" width="1000" height="56" fill="#7f8388" />
+<line x1="0" y1="190" x2="1000" y2="190" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="22 16"/>
+<line x1="500" y1="240" x2="500" y2="360" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="16 12"/>
+<g transform="translate(110 240) rotate(0) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#c1121c" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(110 140) rotate(0) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#c1121c" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(116 140) rotate(180) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#ddd" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(890 140) rotate(180) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#c1121c" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(890 240) rotate(180) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#c1121c" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(884 240) rotate(0) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#ddd" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(628 240) rotate(0) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#f6c500" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(372 140) rotate(180) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#f6c500" stroke="#444" stroke-width=".8"/></g>
+<g transform="translate(548 256) rotate(-90) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><rect x="-2" y="-12" width="4" height="24" fill="#8d959b" /><rect x="-6" y="-12" width="4" height="24" fill="#c1121c" stroke="#444" stroke-width=".8"/></g></g>
+<g transform="translate(40 204) rotate(0) scale(1)"><rect x="-17" y="-8" width="34" height="16" fill="#3d6fa3" rx="4"/><rect x="3" y="-6.5" width="7" height="13" fill="#cfe3f2" /><rect x="-13" y="-6" width="5" height="12" fill="#cfe3f2" /></g>
+<line x1="64" y1="204" x2="90.2" y2="204" stroke="#fff" stroke-width="3" /><g transform="translate(98 204) rotate(0) scale(1)"><path d="M0 0 L-9.360000000000001 -5.46 L-9.360000000000001 5.46 Z" fill="#fff" /></g>
+<g transform="translate(960 176) rotate(180) scale(1)"><rect x="-17" y="-8" width="34" height="16" fill="#55606a" rx="4"/><rect x="3" y="-6.5" width="7" height="13" fill="#cfe3f2" /><rect x="-13" y="-6" width="5" height="12" fill="#cfe3f2" /></g>
+<line x1="936" y1="176" x2="909.8" y2="176" stroke="#fff" stroke-width="3" /><g transform="translate(902 176) rotate(180) scale(1)"><path d="M0 0 L-9.360000000000001 -5.46 L-9.360000000000001 5.46 Z" fill="#fff" /></g>
+<g transform="translate(515 335) rotate(-90) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><rect x="-17" y="-8" width="34" height="16" fill="#8a4b3b" rx="4"/><rect x="3" y="-6.5" width="7" height="13" fill="#cfe3f2" /><rect x="-13" y="-6" width="5" height="12" fill="#cfe3f2" /></g></g>
+<circle cx="110" cy="272" r="14" fill="#1d5fa8" /><text x="110" y="278" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="110" cy="108" r="14" fill="#1d5fa8" /><text x="110" y="114" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="142" cy="108" r="14" fill="#1d5fa8" /><text x="142" y="114" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<circle cx="890" cy="108" r="14" fill="#1d5fa8" /><text x="890" y="114" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="890" cy="272" r="14" fill="#1d5fa8" /><text x="890" y="278" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="858" cy="272" r="14" fill="#1d5fa8" /><text x="858" y="278" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<circle cx="628" cy="272" r="14" fill="#1d5fa8" /><text x="628" y="278" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="350" cy="132" r="14" fill="#1d5fa8" /><text x="350" y="138" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="548" cy="286" r="14" fill="#1d5fa8" /><text x="548" y="292" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<line x1="110" y1="62" x2="500" y2="62" stroke="#b3261e" stroke-width="1.6" /><g transform="translate(110 62) rotate(0) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><g transform="translate(500 62) rotate(180) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><text x="245" y="54" font-size="17" fill="#b3261e" text-anchor="middle" font-weight="700">rund 200 m</text>
+<line x1="500" y1="62" x2="890" y2="62" stroke="#b3261e" stroke-width="1.6" /><g transform="translate(500 62) rotate(0) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><g transform="translate(890 62) rotate(180) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><text x="755" y="54" font-size="17" fill="#b3261e" text-anchor="middle" font-weight="700">rund 200 m</text>
+<line x1="110" y1="56" x2="110" y2="92" stroke="#b3261e" stroke-width="1.2" />
+<line x1="890" y1="56" x2="890" y2="92" stroke="#b3261e" stroke-width="1.2" />
+<line x1="500" y1="50" x2="500" y2="235" stroke="#b3261e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="372" y1="100" x2="420" y2="100" stroke="#b3261e" stroke-width="1.6" /><g transform="translate(372 100) rotate(0) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><g transform="translate(420 100) rotate(180) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><text x="396" y="92" font-size="14" fill="#b3261e" text-anchor="middle" font-weight="700">rund 5 m</text>
+<line x1="372" y1="94" x2="372" y2="126" stroke="#b3261e" stroke-width="1.2" />
+<line x1="420" y1="94" x2="420" y2="217" stroke="#b3261e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="578" y1="218" x2="578" y2="256" stroke="#b3261e" stroke-width="1.6" /><g transform="translate(578 218) rotate(90) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><g transform="translate(578 256) rotate(270) scale(1)"><path d="M0 0 L9 -3.5 L9 3.5 Z" fill="#b3261e" /></g><text x="584" y="242" font-size="14" fill="#b3261e" text-anchor="start" font-weight="700">5 m</text>
+<line x1="562" y1="256" x2="584" y2="256" stroke="#b3261e" stroke-width="1.2" />
+<text x="545" y="352" font-size="13" fill="#5d646b" text-anchor="start">Die 200 m zählen ab Mitte der Einmündung</text>
+<circle cx="50" cy="392" r="15" fill="#fff" stroke="#999" stroke-width=".7"/><circle cx="50" cy="392" r="12.45" fill="none" stroke="#c1121c" stroke-width="3.9"/><text x="50" y="396.2" font-size="12.299999999999999" fill="#22262a" text-anchor="middle" font-weight="700">70</text>
+<circle cx="84" cy="392" r="15" fill="#fff" stroke="#999" stroke-width=".7"/><circle cx="84" cy="392" r="12.45" fill="none" stroke="#c1121c" stroke-width="3.9"/><rect x="76.2" y="390.5" width="6.6" height="3.6" fill="#c1121c" rx="1.5"/><rect x="85.2" y="390.5" width="6.6" height="3.6" fill="#1c1e20" rx="1.5"/>
+<text x="112" y="398" font-size="15.5" fill="#22262a" text-anchor="start">1  Tempo 70 über Überholverbot, rechts und links, je Richtung. Mit durchgezogener Mittellinie nur Tempo 70</text>
+<g transform="translate(67 430) rotate(45) scale(1)"><rect x="-12.16" y="-12.16" width="24.32" height="24.32" fill="#fff" stroke="#1c1e20" stroke-width="1.4" rx="2"/><rect x="-6.72" y="-6.72" width="13.44" height="13.44" fill="#f6c500" stroke="#1c1e20" stroke-width="1"/></g>
+<text x="112" y="436" font-size="15.5" fill="#22262a" text-anchor="start">2  Vorfahrtstraße: gleich hinter dem Ende der Eckrundung, rechts, je Richtung</text>
+<path d="M67 483 L83.5 455.1 H50.5 Z" fill="#fff" stroke="#c1121c" stroke-width="3.9" stroke-linejoin="round"/>
+<text x="112" y="474" font-size="15.5" fill="#22262a" text-anchor="start">3  Vorfahrt gewähren (oder Stopp): an der Nebenstraße, unmittelbar vor der Bundesstraße, rechts</text>
+<circle cx="67" cy="508" r="15" fill="#fff" stroke="#1c1e20" stroke-width="1.4"/><line x1="55.3" y1="514.9" x2="73.9" y2="496.3" stroke="#1c1e20" stroke-width="1.5" /><line x1="57.7" y1="517.3" x2="76.3" y2="498.7" stroke="#1c1e20" stroke-width="1.5" /><line x1="60.1" y1="519.7" x2="78.7" y2="501.1" stroke="#1c1e20" stroke-width="1.5" />
+<text x="112" y="514" font-size="15.5" fill="#22262a" text-anchor="start">4  Ende aller Verbote: auf der Rückseite des linken Schildes. Wer wegfährt, sieht es rechts</text>
+<text x="112" y="543" font-size="14" fill="#5d646b" text-anchor="start">Wegweiser und Nummernschild am selben Knoten: Seite Wegweiser</text>
+</svg>

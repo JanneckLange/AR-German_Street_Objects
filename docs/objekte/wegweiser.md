@@ -76,7 +76,8 @@ Testaufstellung auf einer Karte des Spiels, mit den voreingestellten Texten.
    Alle Felder und ihre Voreinstellungen stehen unter [Aufstellen](../aufstellen.md).
 5. Am Vorwegweiser ein Ziel leeren, wenn es dort keinen Arm gibt. Ab Werk sind alle drei Arme beschriftet.
 6. Vorwegweiser 100 bis 250 m davor, Nummernschild 50 bis 150 m dahinter, dann alles für die Gegenrichtung.
-7. An die Ecken der Einmündung gehören gelbe [Leitpfosten](leitpfosten.md).
+7. Alter einstellen: Feld `Zustand` am Baustein `NDS_VerfallComponent` der Aufstellung auf SAUBER, GEBRAUCHT oder STARK_VERWITTERT. An neuen Bundesstraßen stehen saubere, an alten Straßen gebrauchte (geschätzt).
+8. An die Ecken der Einmündung gehören gelbe [Leitpfosten](leitpfosten.md). Vorfahrt und Tempo am selben Knoten: Seite [Verkehrszeichen](verkehrszeichen.md).
 
 ## Was gehört zusammen?
 

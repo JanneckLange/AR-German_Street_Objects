@@ -1,0 +1,60 @@
+GenericEntity {
+ ID "6395359F0028B79C"
+ components {
+  Hierarchy "{09146D530F952B2D}" {
+  }
+  MeshObject "{D7EE2DF47971DED7}" {
+   Object "{ABE7B48FF5211197}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Ronde_750_Schelle76.xob"
+   Materials {
+    MaterialAssignClass "{D72B231F6837D9D9}" {
+     SourceMaterial "NDS_Z_274_70"
+     AssignedMaterial "{3C759097868BA246}Assets/NDS_Schilder/_Gemeinsam/NDS_Z_274_60.emat"
+    }
+   }
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 11.3
+  }
+  RigidBody "{6EAA494C4B9123EC}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{9525F50C6A74768C}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 200
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{10629A0907B74BAE}" {
+     m_ModelPrefabs {
+      "{ABE7B48FF5211197}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Ronde_750_Schelle76.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 5
+     m_eMaterialSoundType METAL_LIGHT
+    }
+    SCR_ParticleSpawnable "{5C30FFD9D39DE694}" {
+     m_vOffsetPosition 0 0 0
+     m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+    }
+   }
+   m_eMaterialSoundType BREAK_METAL
+  }
+  RplComponent "{F8478E79DE6632BB}" {
+  }
+  NDS_VerfallComponent "{F2C0773936F50D70}" {
+   m_iZustand 0
+   m_sGebraucht "{273619BF37FCE1F3}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_1.xob"
+   m_sStark "{2C5FFFA8B3B97F0B}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_2.xob"
+   m_iMuster 0
+   m_sGebraucht2 "{BE862F8FD3629C83}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_B_1.xob"
+   m_sStark2 "{39580FD5AE27F31F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_Ronde_750_Schelle76_B_2.xob"
+  }
+ }
+ Flags 0x403 0
+}

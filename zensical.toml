@@ -9,11 +9,13 @@ nav = [
   { "Handbuch" = [
     { "Ortstafeln" = "objekte/ortstafeln.md" },
     { "Wegweiser" = "objekte/wegweiser.md" },
+    { "Verkehrszeichen" = "objekte/verkehrszeichen.md" },
     { "Leitpfosten" = "objekte/leitpfosten.md" },
   ] },
   { "Katalog" = "katalog.md" },
   { "Aufstellen" = "aufstellen.md" },
   { "Grenzen" = "grenzen.md" },
+  { "Änderungen" = "aenderungen.md" },
   { "Lizenzen" = "lizenzen.md" },
 ]
 

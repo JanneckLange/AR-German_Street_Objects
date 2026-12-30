@@ -44,6 +44,11 @@ GenericEntity {
    m_bRechts 0
    m_fBreite 2000
   }
+  NDS_VerfallComponent "{67057B412919DA95}" {
+   m_iZustand 0
+   m_sGebraucht "{41F4E2F558D18BFB}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2000x450_Pfeil_Links_1.xob"
+   m_sStark "{3ED759F959C0AFF1}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2000x450_Pfeil_Links_2.xob"
+  }
  }
  Flags 0x403 0
  {

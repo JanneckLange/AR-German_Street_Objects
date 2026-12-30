@@ -3,7 +3,10 @@ GenericEntity {
  components {
   Hierarchy "{1F67E8B6AC387CE3}" {
   }
-  NDS_VerbundComponent "{E88C64A5AC0DECD0}" {
+  NDS_VerfallComponent "{E88C64A5AC0DECD0}" {
+   m_iZustand 0
+  }
+  NDS_VerbundComponent "{E4FBDA4FF89453AD}" {
   }
  }
  {

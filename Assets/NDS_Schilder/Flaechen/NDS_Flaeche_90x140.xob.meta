@@ -3,9 +3,9 @@ MetaFileClass {
  Configurations {
   FBXResourceClass PC {
    MaterialAssigns {
-    MaterialAssignClass "{CA18439E7CF5875F}" {
-     SourceMaterial "NDS_Schildflaeche"
-     AssignedMaterial "{72CB9D1D4FD85F58}Assets/NDS_Schilder/_Gemeinsam/NDS_Schildflaeche.emat"
+    MaterialAssignClass "{8FFF91AA5B9E8DEE}" {
+     SourceMaterial "NDS_Schildflaeche_Station"
+     AssignedMaterial "{1ACECF836CC0F01E}Assets/NDS_Schilder/_Gemeinsam/NDS_Schildflaeche_Station.emat"
     }
    }
    MeshParams {

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{18C028AD69CAEED9}PrefabsEditable/Auto/NDS_Schilder/Verkehrszeichen/E_NDS_Zeichen_278_70_D750.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

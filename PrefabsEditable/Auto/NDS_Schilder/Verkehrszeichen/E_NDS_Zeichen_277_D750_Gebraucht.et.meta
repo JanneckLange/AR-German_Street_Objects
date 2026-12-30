@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6C81EDF7391BF3B9}PrefabsEditable/Auto/NDS_Schilder/Verkehrszeichen/E_NDS_Zeichen_277_D750_Gebraucht.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,34 @@
+GenericEntity : "{19B69D96187B2F04}Prefabs/NDS_Schilder/Ortstafel/NDS_Ortstafel_Rohrrahmen.et" {
+ ID "B004467615CAD3E8"
+ components {
+  SCR_EditableEntityComponent "{7C3A1B7A7FBDDBA0}" : "{996046FE206C699A}Prefabs/Editor/Components/Default_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5DF33FCDCE86F5F4}" {
+    Name "#NDS-EditableEntity_Ortstafel_Rohrrahmen_Gebraucht_Name"
+    m_Image "{F546092BC09E2BD4}UI/Textures/EditorPreviews/NDS_Schilder/E_NDS_Ortstafel_Rohrrahmen.edds"
+    m_aAuthoredLabels {
+     CONTENT_MODDED
+    }
+    m_aAutoLabels {
+     THEME_SIGNS THEME_INFRASTRUCTURE ENTITYTYPE_OBJECT SIZE_S
+    }
+   }
+  }
+  SCR_PreviewEntityComponent "{8C9918D9C54AAA0E}" : "{6CADA7A88A6265FD}Prefabs/Editor/Components/PreviewEntityComponentClass.ct" {
+   m_bRuntime 0
+   m_aEntries {
+    SCR_BasePreviewEntry "{100FE0B455A77932}" {
+     m_iParentID -1
+     m_Mesh "{860B7158695FBA33}Assets/NDS_Schilder/Ortstafel/NDS_Ortstafel_Rohrrahmen.xob"
+     m_Flags 0
+     m_Shape MESH
+     m_iPivotID ""
+     m_vPosition 0 0 0
+     m_vAngles 0 0 0
+    }
+   }
+  }
+  NDS_VerfallComponent "{3525E0A2994DCB09}" {
+   m_iZustand 1
+  }
+ }
+}

@@ -1,0 +1,23 @@
+NDS Schilder
+Copyright (c) 2026 JanneckLange (https://github.com/JanneckLange)
+
+Die Mod NDS Schilder in diesem Repository steht unter der
+Arma Public License Share Alike (APL-SA).
+
+This mod is licensed under the Arma Public License Share Alike (APL-SA).
+
+Verbindlicher Text / full legal text:
+https://www.bohemia.net/community/licenses/arma-public-license-share-alike
+
+In Kurzform, ohne rechtliche Wirkung: Weitergeben und Verändern ist erlaubt,
+mit Nennung des Urhebers, nicht kommerziell und nur für Spiele der Arma-Reihe.
+Veränderte Fassungen müssen wieder unter der APL-SA stehen.
+
+
+Ausgenommen / not covered by the APL-SA:
+
+- Schrift "Alte DIN 1451 Mittelschrift" von Peter Wiegel (CAT-Fonts),
+  Dateien in UI/Fonts/NDS_Schilder/: SIL Open Font License 1.1,
+  Text in UI/Fonts/NDS_Schilder/DIN1451_Mittelschrift_Lizenz_OFL.txt
+- Arma Reforger und seine Inhalte: Eigentum von Bohemia Interactive.
+  Die Mod verweist nur auf Werkstoffe und Prefabs des Spiels.
