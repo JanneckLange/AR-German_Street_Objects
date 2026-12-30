@@ -62,6 +62,12 @@ StringTable {
    Target_de_de "Nummernschild Bundesstr. (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{02DE71C5AB1EA219}" {
+   Id "NDS-EditableEntity_Ortstafel_Einzelpfosten_Gebraucht_Name"
+   Target_en_us "Town Sign, Single Post, Used (NDS)"
+   Target_de_de "Ortsschild Einzelpfosten gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{BA445F7B80971EDD}" {
    Id "NDS-EditableEntity_Ortstafel_Einzelpfosten_Name"
    Target_en_us "Town Sign, Single Post (NDS)"
@@ -84,6 +90,12 @@ StringTable {
    Id "NDS-EditableEntity_Pfeilwegweiser_Bundesstrasse_Links_Name"
    Target_en_us "Direction Sign, B-Road Left (NDS)"
    Target_de_de "Wegweiser Bundesstr. links (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3F97135F1B0E4898}" {
+   Id "NDS-EditableEntity_Pfeilwegweiser_Bundesstrasse_Rechts_Gebraucht_Name"
+   Target_en_us "Direction Sign, B-Road Right, Used (NDS)"
+   Target_de_de "Wegweiser Bundesstr. rechts gebraucht (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{F3A79219AF018F64}" {
@@ -114,6 +126,18 @@ StringTable {
    Id "NDS-EditableEntity_Vorwegweiser_Name"
    Target_en_us "Advance Direction Sign (NDS)"
    Target_de_de "Vorwegweiser Kreuzung (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{25560472371BA84D}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_D750_Gebraucht_Name"
+   Target_en_us "Speed Limit 70, Used (NDS)"
+   Target_de_de "Tempo 70 gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{1D875EA8B05C4DB0}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_D750_Name"
+   Target_en_us "Speed Limit 70 (NDS)"
+   Target_de_de "Tempo 70 (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
  }

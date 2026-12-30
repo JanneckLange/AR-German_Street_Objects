@@ -1,0 +1,42 @@
+MetaFileClass {
+ Name "{95E156B4950FF1DC}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2800_oben_2.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{73270B9D39F6081F}" {
+     SourceMaterial "NDS_Verfall"
+     AssignedMaterial "{21979BA71BD77BED}Assets/NDS_Schilder/_Gemeinsam/NDS_Verfall.emat"
+    }
+   }
+   MeshParams {
+    MeshParam NDS_Verfall_Pfosten_76_2800_oben_2 {
+    }
+   }
+   Common TXOCommonClass "{80B2BED78E7F5A73}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.3.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{0DC6E64E9A57B918}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{3716CA8DCA743F14}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{E40D140EB0EA190A}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{2079E8E60B2CAD3D}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6772EEEFDB2E6400}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

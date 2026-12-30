@@ -195,6 +195,7 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 	protected static const int ANHALTEN = 1000;	//!< danach wird die Textur nicht mehr neu gezeichnet
 	protected static const int MINDESTENS = 5;	//!< so viele Durchgaenge der Warteschlange muessen vorher noch gelaufen sein (Ruckler beim Laden)
 	protected static const int TRAEGERFRIST = 100;	//!< so lange nach der Zerstoerung darf das Truemmerstueck auf sich warten lassen (Mitspieler)
+	protected static const float BLEICH = 0.035;	//!< stark verwittert: so viel heller Schleier liegt ueber dem ganzen Bild
 	protected static const float RUECKWEG = 1.15;	//!< ausgeschaltet wird erst etwas weiter weg als eingeschaltet
 
 	protected Widget m_wRahmen;
@@ -206,6 +207,7 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 	protected bool m_bHoertZu;	//!< am Schadens-Ereignis des Traegers angemeldet (nur solange die Flaeche gezeichnet ist)
 	protected IEntity m_Truemmer;	//!< Truemmerstueck, auf dem die Flaeche nach der Zerstoerung liegt
 	protected bool m_bAufTruemmer;
+	protected bool m_bBleich;	//!< auf dem Truemmerstueck: die Tafel war ausgebleicht (NDS_VerfallComponent)
 	protected int m_iDurchgang;	//!< Durchgaenge der Warteschlange seit Ablauf von ANHALTEN
 	protected int m_iUnnoetig;	//!< Pruefungen in Folge, in denen die Flaeche nicht mehr gebraucht wurde
 
@@ -351,6 +353,7 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 				m_Grundfarbe = grund;
 		}
 
+		m_bBleich = IstBleich(owner);
 		HoerZu(false);
 		m_Traeger = null;
 		m_bTraegerGesucht = true;	// ein Truemmerstueck ist kein zerstoerbarer Traeger
@@ -421,6 +424,13 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 	}
 
 	//------------------------------------------------------------------------------------------------
+	//! Stark verwittert: die Folie ist ausgebleicht, das Bild wird gedaempft gezeichnet
+	protected bool IstBleich(IEntity owner)
+	{
+		return m_bBleich || NDS_VerfallComponent.ZustandAn(owner.GetParent()) == NDS_EVerfall.STARK_VERWITTERT;
+	}
+
+	//------------------------------------------------------------------------------------------------
 	protected NDS_SchildInhaltComponent FindeInhalt(IEntity owner)
 	{
 		IEntity eltern = owner.GetParent();
@@ -457,8 +467,15 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 		array<float> ecken = {0, 0, m_fBreite, 0, m_fBreite, m_fHoehe, 0, m_fHoehe};
 		array<int> dreiecke = {0, 1, 2, 0, 2, 3};
 		z.Dreiecke(ecken, dreiecke, grund);
+		bool bleich = IstBleich(owner);
+		Color schleier = Color.FromRGBA(222, 218, 206, 255 * BLEICH);
 		if (!elemente)
+		{
+			if (bleich)
+				z.Dreiecke(ecken, dreiecke, schleier);
+
 			return;
+		}
 
 		// Gruppen: alle Texte einer Gruppe bekommen die Verkleinerung der laengsten Zeile
 		map<int, float> gruppen = new map<int, float>();
@@ -491,6 +508,9 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 			if (element)
 				element.Zeichne(z);
 		}
+
+		if (bleich)
+			z.Dreiecke(ecken, dreiecke, schleier);
 	}
 
 	//------------------------------------------------------------------------------------------------

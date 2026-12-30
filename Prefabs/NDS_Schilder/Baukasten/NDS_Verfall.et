@@ -1,0 +1,15 @@
+GenericEntity {
+ ID "C08277306F259CE0"
+ components {
+  Hierarchy "{A750778A443FB56D}" {
+  }
+  MeshObject "{6482EE18135D2157}" {
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 4
+  }
+  NDS_AnhaftungComponent "{DFBE6534EC32E25D}" {
+  }
+ }
+}

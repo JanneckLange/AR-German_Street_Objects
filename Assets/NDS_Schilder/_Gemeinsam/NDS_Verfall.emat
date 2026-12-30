@@ -1,0 +1,9 @@
+MatPBRDecal {
+ Color 1 1 1 1
+ AlphaMul 1
+ BlendMode AlphaBlend
+ RoughnessScale 1
+ MetalnessScale 0
+ BCRMap "{CD2A7BADF97E89CA}Assets/NDS_Schilder/_Gemeinsam/NDS_Verfall_BCR.edds"
+ OpacityMap "{73E6F0479FC094AC}Assets/NDS_Schilder/_Gemeinsam/NDS_Verfall_A.edds"
+}

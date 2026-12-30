@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{EA69B24B497E00F2}PrefabsEditable/Auto/NDS_Schilder/Wegweiser/E_NDS_Pfeilwegweiser_Bundesstrasse_Rechts_Gebraucht.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -211,9 +211,19 @@ class NDS_AnhaftungComponent : ScriptComponent
 	protected static int s_iNaechster;
 
 	protected ref Resource m_Bruch;
+	protected ref Resource m_Stumpf;
+	protected ResourceName m_sStumpfmodell;	//!< Teil des Belags, der am Stumpf bleibt (nur bei NDS_VerfallComponent)
 	protected SCR_DestructionMultiPhaseComponent m_Traeger;
 	protected IEntity m_Truemmer;
 	protected bool m_bAufTruemmer;
+
+	//------------------------------------------------------------------------------------------------
+	//! Von NDS_VerfallComponent: Belag fuer das Bruchstueck und fuer den Stumpf
+	void SetNetze(ResourceName bruch, ResourceName stumpf)
+	{
+		m_sBruchmodell = bruch;
+		m_sStumpfmodell = stumpf;
+	}
 
 	//------------------------------------------------------------------------------------------------
 	//! Von NDS_TafelTruemmer: das Truemmerstueck hat denselben Ursprung wie das zerstoerte Teil
@@ -230,6 +240,10 @@ class NDS_AnhaftungComponent : ScriptComponent
 		Math3D.MatrixInvMultiply4(lageAlt, lage, aufTeil);
 		Math3D.MatrixMultiply4(lageNeu, aufTeil, lage);
 		alt.RemoveChild(owner, true);
+
+		// Was unten am Stumpf haftet, bleibt dort
+		if (!m_sStumpfmodell.IsEmpty())
+			NDS_VerfallComponent.Haenge(alt, m_sStumpfmodell, aufTeil[3], "", m_sStumpfmodell);
 
 		if (!m_sBruchmodell.IsEmpty())
 		{
@@ -252,11 +266,25 @@ class NDS_AnhaftungComponent : ScriptComponent
 	}
 
 	//------------------------------------------------------------------------------------------------
+	//! Kein Truemmerstueck, oder das Teil war schon zerstoert: nur der Belag am Stumpf bleibt
 	void Verschwinde()
 	{
 		s_aAlle.RemoveItem(this);
-		if (GetOwner())
-			GetOwner().ClearFlags(EntityFlags.VISIBLE, false);
+		IEntity owner = GetOwner();
+		if (!owner)
+			return;
+
+		if (!m_sStumpfmodell.IsEmpty())
+		{
+			m_Stumpf = Resource.Load(m_sStumpfmodell);
+			if (m_Stumpf && m_Stumpf.IsValid() && m_Stumpf.GetResource().ToVObject())
+			{
+				owner.SetObject(m_Stumpf.GetResource().ToVObject(), "");
+				return;
+			}
+		}
+
+		owner.ClearFlags(EntityFlags.VISIBLE, false);
 	}
 
 	//------------------------------------------------------------------------------------------------

@@ -3,7 +3,10 @@ GenericEntity {
  components {
   Hierarchy "{672BE91175E78E41}" {
   }
-  NDS_VerbundComponent "{62ADB18868912A48}" {
+  NDS_VerfallComponent "{62ADB18868912A48}" {
+   m_iZustand 0
+  }
+  NDS_VerbundComponent "{01BE170627390387}" {
   }
  }
  {
@@ -55,6 +58,16 @@ GenericEntity {
      m_eMaterialSoundType BREAK_METAL_POLE
     }
     RplComponent "{D02E07062A2A519E}" {
+    }
+    NDS_VerfallComponent "{781103C644D97C04}" {
+     m_iZustand -1
+     m_sGebraucht "{2CB0EE0ED4486A8D}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_1.xob"
+     m_sStark "{8D01964CB45D0B61}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_2.xob"
+     m_sGebrauchtBruch "{9ED61299A7D16BE0}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_1.xob"
+     m_sStarkBruch "{88910BC34E2E8CDA}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_2.xob"
+     m_sGebrauchtStumpf "{49E8AECDD0E9074F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_1.xob"
+     m_sStarkStumpf "{80F0A2F279B5AF7C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_2.xob"
+     m_fGelaende 0.1
     }
    }
    coords 0.45 -0.1 0
@@ -109,6 +122,16 @@ GenericEntity {
     }
     RplComponent "{04F69D941E0FAA18}" {
     }
+    NDS_VerfallComponent "{19AD75EE08FC336D}" {
+     m_iZustand -1
+     m_sGebraucht "{2CB0EE0ED4486A8D}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_1.xob"
+     m_sStark "{8D01964CB45D0B61}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_2.xob"
+     m_sGebrauchtBruch "{9ED61299A7D16BE0}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_1.xob"
+     m_sStarkBruch "{88910BC34E2E8CDA}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2550_oben_2.xob"
+     m_sGebrauchtStumpf "{49E8AECDD0E9074F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_1.xob"
+     m_sStarkStumpf "{80F0A2F279B5AF7C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_2.xob"
+     m_fGelaende 0.1
+    }
    }
    coords -0.45 -0.1 0
    Flags 0x403 0
@@ -161,6 +184,11 @@ GenericEntity {
      m_sNummer "999"
      m_bRechts 1
      m_fBreite 2500
+    }
+    NDS_VerfallComponent "{59491521A71B1D7A}" {
+     m_iZustand -1
+     m_sGebraucht "{7CF30DD136C915E3}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2500x450_Pfeil_Rechts_1.xob"
+     m_sStark "{4A6B98CA48082172}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_2500x450_Pfeil_Rechts_2.xob"
     }
    }
    coords -0.15 2.225 -0

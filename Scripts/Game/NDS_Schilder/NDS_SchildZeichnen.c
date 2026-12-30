@@ -144,6 +144,9 @@ class NDS_SchildVorschauZeichner : NDS_SchildZeichner
 	//------------------------------------------------------------------------------------------------
 	override void Dreiecke(notnull array<float> punkte, notnull array<int> ecken, notnull Color farbe)
 	{
+		if (farbe.A() < 0.5)
+			return;
+
 		m_iLage++;
 		vector p[HOECHSTENS];
 		int n = Math.Min(ecken.Count(), HOECHSTENS);

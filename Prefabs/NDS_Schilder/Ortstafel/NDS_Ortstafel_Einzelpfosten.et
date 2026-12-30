@@ -50,6 +50,16 @@ GenericEntity {
   }
   NDS_OrtstafelComponent "{D7CFCEE241C978CD}" {
   }
+  NDS_VerfallComponent "{D59C45FEEAF3E27D}" {
+   m_iZustand 0
+   m_sGebraucht "{D33243D9705A3EF3}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2650_1.xob"
+   m_sStark "{CB808C022801A57D}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2650_2.xob"
+   m_sGebrauchtBruch "{F7064F4FA78B91B9}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2650_oben_1.xob"
+   m_sStarkBruch "{1E14007A4ED1063D}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_2650_oben_2.xob"
+   m_sGebrauchtStumpf "{49E8AECDD0E9074F}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_1.xob"
+   m_sStarkStumpf "{80F0A2F279B5AF7C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_76_Stumpf_2.xob"
+   m_fGelaende 0
+  }
  }
  Flags 0x403 0
  {
@@ -94,6 +104,11 @@ GenericEntity {
      m_eMaterialSoundType BREAK_METAL
     }
     RplComponent "{13437C9AA51C8221}" {
+    }
+    NDS_VerfallComponent "{82E222665ECA7306}" {
+     m_iZustand -1
+     m_sGebraucht "{48F80972DA1CC46C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_900x600_Flach_1.xob"
+     m_sStark "{69D4E3E1D5AB521A}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_900x600_Flach_2.xob"
     }
    }
    coords 0 2.3 -0
@@ -160,6 +175,11 @@ GenericEntity {
      m_eMaterialSoundType BREAK_METAL
     }
     RplComponent "{4CCD9E832E21BD5C}" {
+    }
+    NDS_VerfallComponent "{4E97B6094345FDC6}" {
+     m_iZustand -1
+     m_sGebraucht "{48F80972DA1CC46C}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_900x600_Flach_1.xob"
+     m_sStark "{69D4E3E1D5AB521A}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_900x600_Flach_2.xob"
     }
    }
    coords 0 2.3 -0
