@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C6994D83135B98B5}Prefabs/NDS_Schilder/Verkehrszeichen/NDS_Zeichen_306_1002_22.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

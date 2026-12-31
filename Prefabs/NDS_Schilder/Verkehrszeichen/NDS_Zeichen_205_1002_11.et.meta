@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D512C1BFE9B5DC91}Prefabs/NDS_Schilder/Verkehrszeichen/NDS_Zeichen_205_1002_11.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

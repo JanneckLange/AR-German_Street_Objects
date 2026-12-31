@@ -16,11 +16,11 @@ GenericEntity {
     Hierarchy "{7D4BFAD7BC9CA67B}" {
     }
     MeshObject "{4737D2BB0A5243E3}" {
-     Object "{8C7DB2BAC1A18501}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_4500.xob"
+     Object "{2178374AD088AEA9}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_5000.xob"
      LODFactors {
       10 5 1 1 1
      }
-     PixelSizeScale 2.7
+     PixelSizeScale 2.4
     }
     RigidBody "{822E63A64660B373}" {
      ResponseIndex "TinyDestructible"
@@ -38,7 +38,7 @@ GenericEntity {
      m_DestroySpawnObjects {
       NDS_TafelTruemmer "{4E78EB6D7BF35CC0}" {
        m_ModelPrefabs {
-        "{660E0BC3DE48E3CC}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_4500_dbr_T800.xob"
+        "{C00E91CDE985CD3F}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_5000_dbr_T800.xob"
        }
        m_fMass 9
        m_eMaterialSoundType METAL_POLE
@@ -52,7 +52,7 @@ GenericEntity {
      m_aDamagePhases {
       SCR_DamagePhaseData "{E70BE60E1D812F24}" {
        m_fPhaseHealth 1000
-       m_PhaseModel "{76662801A1CE0705}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_4500_dst_T800.xob"
+       m_PhaseModel "{1E7600B7817B08BC}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_76_5000_dst_T800.xob"
       }
      }
      m_eMaterialSoundType BREAK_METAL_POLE

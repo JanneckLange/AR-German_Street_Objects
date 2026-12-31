@@ -1,0 +1,11 @@
+MatPBRBasic {
+ Color 1 1 1 1
+ MetalnessScale 0
+ RoughnessScale 0.2
+ BCRMap "{E84A08D91427B014}Assets/NDS_Schilder/_Gemeinsam/NDS_Z_1002_12_BCR.edds"
+ NMOMap "{2776C74E037D80FB}Assets/NDS_Schilder/_Gemeinsam/NDS_Tafel_Welle_NMO.edds"
+ NormalPower 3
+ DetailNormalMap "{B5670F218AB9F2C8}Assets/NDS_Schilder/_Gemeinsam/NDS_Folie_Wabe_NMO.edds"
+ UVSrcDetailNormalMap "UV set 2"
+ DetailNormalPower 1.6
+}

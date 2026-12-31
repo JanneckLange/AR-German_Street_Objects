@@ -1,0 +1,86 @@
+GenericEntity {
+ ID "427E3B359F458B21"
+ components {
+  Hierarchy "{544A55888C5F207C}" {
+  }
+  MeshObject "{0AAF948CA9812AD6}" {
+   Object "{0E4037CD0CEB70DA}Assets/NDS_Schilder/Baukasten/NDS_Tafel_600x330_Schelle76.xob"
+   Materials {
+    MaterialAssignClass "{C523F8807058C1E0}" {
+     SourceMaterial "NDS_Z_1004_30"
+     AssignedMaterial "{D48717A9631B123A}Assets/NDS_Schilder/_Gemeinsam/NDS_Z_1001_30_750.emat"
+    }
+   }
+   LODFactors {
+    10 5 1 1 1
+   }
+   PixelSizeScale 12
+  }
+  RigidBody "{79701259BBA44EA0}" {
+   ResponseIndex "TinyDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DestructionMultiPhaseComponent "{50C50FD906622921}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     "Kinetic multiplier" 0.1
+    }
+   }
+   m_fBaseHealth 200
+   m_DestroySpawnObjects {
+    NDS_TafelTruemmer "{8F5602D045CFFF1C}" {
+     m_ModelPrefabs {
+      "{0E4037CD0CEB70DA}Assets/NDS_Schilder/Baukasten/NDS_Tafel_600x330_Schelle76.xob"
+     }
+     m_bUseMaterialsFromParent 1
+     m_fMass 2.6
+     m_eMaterialSoundType METAL_LIGHT
+    }
+    SCR_ParticleSpawnable "{01BB341C97D6E070}" {
+     m_vOffsetPosition 0 0 0
+     m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+    }
+   }
+   m_eMaterialSoundType BREAK_METAL
+  }
+  RplComponent "{F6F66D5F88EE73D1}" {
+  }
+  NDS_VerfallComponent "{D2C427CD42F663E6}" {
+   m_iZustand 0
+   m_sGebraucht "{BAA5A1328132DB31}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_600x330_Schelle76_1.xob"
+   m_sStark "{47824A4E8B93A7BB}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_600x330_Schelle76_2.xob"
+  }
+  NDS_ZusatzzahlComponent "{F92C04ED869218B6}" {
+   m_sText "500 m"
+   m_fBreite 600
+   m_fHoehe 330
+   m_bPfeile 1
+  }
+ }
+ Flags 0x403 0
+ {
+  GenericEntity {
+   ID "E24FF3C19D1BCB2A"
+   components {
+    Hierarchy "{328A140DA05D1384}" {
+    }
+    MeshObject "{56A659E8E7BCB53E}" {
+     Object "{9A97A23EE8C6CC03}Assets/NDS_Schilder/Flaechen/NDS_Flaeche_600x330.xob"
+     PixelSizeScale 12
+    }
+    NDS_SchildFlaecheComponent "{6F365403346ED3CD}" {
+     m_iFlaeche 0
+     m_fBreite 600
+     m_fHoehe 330
+     m_fSichtweite 40
+     m_fAufloesung 1
+     m_fStauchung 0.73
+     m_bBleicht 0
+    }
+   }
+   coords 0 0 0.0473
+  }
+ }
+}

@@ -1,0 +1,68 @@
+MetaFileClass {
+ Name "{AD5B6A3196EF978D}Assets/NDS_Schilder/Baukasten/NDS_Tafel_Dreieck_900_Ab_Schelle76.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{3DB6D762BCEC2370}" {
+     SourceMaterial "NDS_Z_205"
+     AssignedMaterial "{70095CF82312CD99}Assets/NDS_Schilder/_Gemeinsam/NDS_Z_205.emat"
+    }
+    MaterialAssignClass "{890A7AF279725993}" {
+     SourceMaterial "NDS_Lack_Grau"
+     AssignedMaterial "{D320FC38E14DDCEA}Assets/NDS_Schilder/_Gemeinsam/NDS_Lack_Grau.emat"
+    }
+    MaterialAssignClass "{AE2A0B4BE3D73C57}" {
+     SourceMaterial "NDS_Verzinkt"
+     AssignedMaterial "{DB2F6BEE878D87EE}Assets/NDS_Schilder/_Gemeinsam/NDS_Verzinkt.emat"
+    }
+   }
+   MeshParams {
+    MeshParam NDS_Tafel_Dreieck_900_Ab_Schelle76 {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_NDS_Tafel_Dreieck_900_Ab_Schelle76_01 {
+     LayerPreset "BuildingFireView"
+     SurfaceProperties {
+      "{B701566F3B8A0DF6}Common/Materials/Game/metal_sheet.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_NDS_Tafel_Dreieck_900_Ab_Schelle76_02 {
+     LayerPreset "Debris"
+     SurfaceProperties {
+      "{B701566F3B8A0DF6}Common/Materials/Game/metal_sheet.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{BEA27BCB4E66E0FC}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "5.3.1"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{B98AAD7F9F362AF6}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{64E03AA6F2D4F044}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{8D0830CC074CF390}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{927AD4300F097305}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{406F71851EC8C4B6}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

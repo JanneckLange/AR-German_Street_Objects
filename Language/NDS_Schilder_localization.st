@@ -188,6 +188,66 @@ StringTable {
    Target_de_de "Kreuzung, rechts vor links (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{1E1A2FEB7849AC6B}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_11_Gebraucht_Name"
+   Target_en_us "Give Way, Crossroads, Priority Road on Left, Used (NDS)"
+   Target_de_de "Vorfahrt gewähren, Kreuzung, Vorfahrt links gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{2A2DE8EDE780B3B7}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_11_Name"
+   Target_en_us "Give Way, Crossroads, Priority Road on Left (NDS)"
+   Target_de_de "Vorfahrt gewähren, Kreuzung, Vorfahrt links (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{B57510D27163D69D}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_14_Gebraucht_Name"
+   Target_en_us "Give Way, Junction, Priority Road on Left, Used (NDS)"
+   Target_de_de "Vorfahrt gewähren, Einmündung, Vorfahrt links gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{A2D847A0230FEAB7}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_14_Name"
+   Target_en_us "Give Way, Junction, Priority Road on Left (NDS)"
+   Target_de_de "Vorfahrt gewähren, Einmündung, Vorfahrt links (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{474C5AF3156A80F0}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_21_Gebraucht_Name"
+   Target_en_us "Give Way, Crossroads, Priority Road on Right, Used (NDS)"
+   Target_de_de "Vorfahrt gewähren, Kreuzung, Vorfahrt rechts gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{8F1065B5AEA4F37F}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_21_Name"
+   Target_en_us "Give Way, Crossroads, Priority Road on Right (NDS)"
+   Target_de_de "Vorfahrt gewähren, Kreuzung, Vorfahrt rechts (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{7CD9AE6209924048}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_24_Gebraucht_Name"
+   Target_en_us "Give Way, Junction, Priority Road on Right, Used (NDS)"
+   Target_de_de "Vorfahrt gewähren, Einmündung, Vorfahrt rechts gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{159EAE7785898440}" {
+   Id "NDS-EditableEntity_Zeichen_205_1002_24_Name"
+   Target_en_us "Give Way, Junction, Priority Road on Right (NDS)"
+   Target_de_de "Vorfahrt gewähren, Einmündung, Vorfahrt rechts (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{81BD42C945D5B57A}" {
+   Id "NDS-EditableEntity_Zeichen_205_1004_30_Gebraucht_Name"
+   Target_en_us "Give Way in 150 m, Used (NDS)"
+   Target_de_de "Vorfahrt gewähren in 150 m gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{C87F130085AB4062}" {
+   Id "NDS-EditableEntity_Zeichen_205_1004_30_Name"
+   Target_en_us "Give Way in 150 m (NDS)"
+   Target_de_de "Vorfahrt gewähren in 150 m (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{AF7D78DD42706FFF}" {
    Id "NDS-EditableEntity_Zeichen_205_Gebraucht_Name"
    Target_en_us "Give Way, Used (NDS)"
@@ -222,6 +282,42 @@ StringTable {
    Id "NDS-EditableEntity_Zeichen_220_Doppelt_Name"
    Target_en_us "One-Way Street, Double-Sided (NDS)"
    Target_de_de "Einbahnstraße doppelseitig (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{85052EC3FBA324A7}" {
+   Id "NDS-EditableEntity_Zeichen_220_Links_Gebraucht_Name"
+   Target_en_us "One-Way Street, Left, Used (NDS)"
+   Target_de_de "Einbahnstraße links gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{7DDD149C2C608432}" {
+   Id "NDS-EditableEntity_Zeichen_220_Links_Name"
+   Target_en_us "One-Way Street, Left (NDS)"
+   Target_de_de "Einbahnstraße links (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{D7BA81146C01EE72}" {
+   Id "NDS-EditableEntity_Zeichen_220_Rechts_Gebraucht_Name"
+   Target_en_us "One-Way Street, Right, Used (NDS)"
+   Target_de_de "Einbahnstraße rechts gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{5C6B205722BA4163}" {
+   Id "NDS-EditableEntity_Zeichen_220_Rechts_Name"
+   Target_en_us "One-Way Street, Right (NDS)"
+   Target_de_de "Einbahnstraße rechts (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{5378ECB8C6B5D7E8}" {
+   Id "NDS-EditableEntity_Zeichen_267_Gebraucht_Name"
+   Target_en_us "No Entry, Used (NDS)"
+   Target_de_de "Einfahrt verboten gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{EEC2DF3A60FEC7E7}" {
+   Id "NDS-EditableEntity_Zeichen_267_Name"
+   Target_en_us "No Entry (NDS)"
+   Target_de_de "Einfahrt verboten (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{1051A64E8B6ED2F9}" {
@@ -284,6 +380,18 @@ StringTable {
    Target_de_de "Tempo 70 auf 500 m (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{2DD371626B9CB4A3}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_276_1001_30_D750_Gebraucht_Name"
+   Target_en_us "Speed Limit 70, No Overtaking, for 500 m, Used (NDS)"
+   Target_de_de "Tempo 70 mit Überholverbot auf 500 m gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3702F750140712C3}" {
+   Id "NDS-EditableEntity_Zeichen_274_70_276_1001_30_D750_Name"
+   Target_en_us "Speed Limit 70, No Overtaking, for 500 m (NDS)"
+   Target_de_de "Tempo 70 mit Überholverbot auf 500 m (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{EAA4B75BA7F1C948}" {
    Id "NDS-EditableEntity_Zeichen_274_70_276_282_D750_Gebraucht_Name"
    Target_en_us "Speed 70, No Overtaking, End on Back, Used (NDS)"
@@ -330,6 +438,18 @@ StringTable {
    Id "NDS-EditableEntity_Zeichen_274_80_D750_Name"
    Target_en_us "Speed Limit 80 (NDS)"
    Target_de_de "Tempo 80 (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{AA7AF060F2F9EB88}" {
+   Id "NDS-EditableEntity_Zeichen_276_1001_30_D750_Gebraucht_Name"
+   Target_en_us "No Overtaking, for 500 m, Used (NDS)"
+   Target_de_de "Überholverbot auf 500 m gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{D3F2BA8A907AB18F}" {
+   Id "NDS-EditableEntity_Zeichen_276_1001_30_D750_Name"
+   Target_en_us "No Overtaking, for 500 m (NDS)"
+   Target_de_de "Überholverbot auf 500 m (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
   CustomStringTableItem "{37612F3CCEBEBB8E}" {
@@ -452,6 +572,66 @@ StringTable {
    Target_de_de "Vorfahrtstraße, knickt nach links ab (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
+  CustomStringTableItem "{744754B48C93D40E}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_12_Gebraucht_Name"
+   Target_en_us "Priority Road Left, Side Road Ahead, Used (NDS)"
+   Target_de_de "Vorfahrtstraße nach links, Einmündung geradeaus gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{5FB712832E3E891F}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_12_Name"
+   Target_en_us "Priority Road Left, Side Road Ahead (NDS)"
+   Target_de_de "Vorfahrtstraße nach links, Einmündung geradeaus (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{53005518FBCA6FF6}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_13_Gebraucht_Name"
+   Target_en_us "Priority Road Left, Side Road on Right, Used (NDS)"
+   Target_de_de "Vorfahrtstraße nach links, Einmündung rechts gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{9BD5E3482D7AA0AE}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_13_Name"
+   Target_en_us "Priority Road Left, Side Road on Right (NDS)"
+   Target_de_de "Vorfahrtstraße nach links, Einmündung rechts (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{6E0EF0E7036BDBC2}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_20_Gebraucht_Name"
+   Target_en_us "Priority Road, Turns Right, Used (NDS)"
+   Target_de_de "Vorfahrtstraße, knickt nach rechts ab gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{88A4FF405732AA3B}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_20_Name"
+   Target_en_us "Priority Road, Turns Right (NDS)"
+   Target_de_de "Vorfahrtstraße, knickt nach rechts ab (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3CB38C21393C66B3}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_22_Gebraucht_Name"
+   Target_en_us "Priority Road Right, Side Road Ahead, Used (NDS)"
+   Target_de_de "Vorfahrtstraße nach rechts, Einmündung geradeaus gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{B485D75253AE7E0A}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_22_Name"
+   Target_en_us "Priority Road Right, Side Road Ahead (NDS)"
+   Target_de_de "Vorfahrtstraße nach rechts, Einmündung geradeaus (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3E06017221575B07}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_23_Gebraucht_Name"
+   Target_en_us "Priority Road Right, Side Road on Left, Used (NDS)"
+   Target_de_de "Vorfahrtstraße nach rechts, Einmündung links gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{A18A44ACC604C58C}" {
+   Id "NDS-EditableEntity_Zeichen_306_1002_23_Name"
+   Target_en_us "Priority Road Right, Side Road on Left (NDS)"
+   Target_de_de "Vorfahrtstraße nach rechts, Einmündung links (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
   CustomStringTableItem "{38B2A708B01D78D0}" {
    Id "NDS-EditableEntity_Zeichen_306_Gebraucht_Name"
    Target_en_us "Priority Road, Used (NDS)"
@@ -462,6 +642,30 @@ StringTable {
    Id "NDS-EditableEntity_Zeichen_306_Name"
    Target_en_us "Priority Road (NDS)"
    Target_de_de "Vorfahrtstraße (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{3E5D645416B093A1}" {
+   Id "NDS-EditableEntity_Zeichen_357_50_Gebraucht_Name"
+   Target_en_us "Dead End, Open to Cyclists and Pedestrians, Used (NDS)"
+   Target_de_de "Sackgasse, Rad und Fuß frei gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{7532E625E1D785F0}" {
+   Id "NDS-EditableEntity_Zeichen_357_50_Name"
+   Target_en_us "Dead End, Open to Cyclists and Pedestrians (NDS)"
+   Target_de_de "Sackgasse, Rad und Fuß frei (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{7C6509045DC2A766}" {
+   Id "NDS-EditableEntity_Zeichen_357_Gebraucht_Name"
+   Target_en_us "Dead End, Used (NDS)"
+   Target_de_de "Sackgasse gebraucht (NDS)"
+   Comment "Name im Game-Master-Katalog"
+  }
+  CustomStringTableItem "{8C1F75626E1A05C3}" {
+   Id "NDS-EditableEntity_Zeichen_357_Name"
+   Target_en_us "Dead End (NDS)"
+   Target_de_de "Sackgasse (NDS)"
    Comment "Name im Game-Master-Katalog"
   }
  }

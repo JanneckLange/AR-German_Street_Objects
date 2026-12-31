@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1B97C2C0F5AC6E3F}PrefabsEditable/Auto/NDS_Schilder/Verkehrszeichen/E_NDS_Zeichen_306_1002_13.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,129 @@
+GenericEntity {
+ ID "3F6F0281054A2FBB"
+ components {
+  Hierarchy "{806E5115693A50BC}" {
+  }
+  NDS_VerfallComponent "{E9D571DD395192EF}" {
+   m_iZustand 0
+  }
+  NDS_VerbundComponent "{FFBE89085082376F}" {
+  }
+ }
+ {
+  GenericEntity {
+   ID "8AF353AB7A558A3A"
+   components {
+    Hierarchy "{13D7729620E25495}" {
+    }
+    MeshObject "{78D167D4E3E2EB8A}" {
+     Object "{D4BA4F68F534A1BC}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_60_4000.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 3
+    }
+    RigidBody "{7FE180735FB1A766}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{F710920A1503E65D}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{C1AABF9FA3AE3F68}" {
+       m_ModelPrefabs {
+        "{5E438CD7851D053F}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_60_4000_dbr.xob"
+       }
+       m_fMass 8
+       m_eMaterialSoundType METAL_POLE
+      }
+      SCR_ParticleSpawnable "{A6AFFFF3F0D45398}" {
+       m_vOffsetPosition 0 1 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_bDeleteAfterFinalPhase 0
+     m_aDamagePhases {
+      SCR_DamagePhaseData "{51BA86BA45D85377}" {
+       m_fPhaseHealth 1000
+       m_PhaseModel "{E4E1B08C8FF375CE}Assets/NDS_Schilder/Baukasten/Dst/NDS_Pfosten_60_4000_dst.xob"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL_POLE
+    }
+    RplComponent "{CAFABE3963B92754}" {
+    }
+    NDS_VerfallComponent "{5EBDDCB4C2BDBD15}" {
+     m_iZustand -1
+     m_sGebraucht "{9BB51694EC0F0059}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2950_1.xob"
+     m_sStark "{90BBEA3EB02E4A75}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2950_2.xob"
+     m_sGebrauchtBruch "{714C1E253D83AFB0}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2950_oben_1.xob"
+     m_sStarkBruch "{9571346B87D3436B}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_2950_oben_2.xob"
+     m_sGebrauchtStumpf "{B71719373321B4EB}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_Stumpf_1.xob"
+     m_sStarkStumpf "{494E16592A681C50}Assets/NDS_Schilder/Verfall/NDS_Verfall_Pfosten_60_Stumpf_2.xob"
+     m_fGelaende -0
+    }
+   }
+   coords -0 0 0
+   Flags 0x403 0
+  }
+  GenericEntity {
+   ID "3CCFE57A73BB287B"
+   components {
+    Hierarchy "{CDFE53D06494439F}" {
+    }
+    MeshObject "{536D5E19BF15AFD0}" {
+     Object "{45B76C8D84EE5980}Assets/NDS_Schilder/Baukasten/NDS_Tafel_600x900_Schelle60.xob"
+     LODFactors {
+      10 5 1 1 1
+     }
+     PixelSizeScale 11.1
+    }
+    RigidBody "{3BD46E38DDADCC84}" {
+     ResponseIndex "TinyDestructible"
+     ModelGeometry 1
+     Static 1
+    }
+    SCR_DestructionMultiPhaseComponent "{EB82A41B043E1A15}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+     Enabled 1
+     "Additional hit zones" {
+      SCR_HitZone Default {
+       "Kinetic multiplier" 0.1
+      }
+     }
+     m_fBaseHealth 200
+     m_DestroySpawnObjects {
+      NDS_TafelTruemmer "{C6A075FD7A0C4DCC}" {
+       m_ModelPrefabs {
+        "{45B76C8D84EE5980}Assets/NDS_Schilder/Baukasten/NDS_Tafel_600x900_Schelle60.xob"
+       }
+       m_bUseMaterialsFromParent 1
+       m_fMass 5.8
+       m_eMaterialSoundType METAL_LIGHT
+      }
+      SCR_ParticleSpawnable "{78C6E3DA47882652}" {
+       m_vOffsetPosition 0 0 0
+       m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+      }
+     }
+     m_eMaterialSoundType BREAK_METAL
+    }
+    RplComponent "{0DF109D064B0E530}" {
+    }
+    NDS_VerfallComponent "{6DE5C0FAA87E44DF}" {
+     m_iZustand -1
+     m_sGebraucht "{4BDE673130D4D293}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_600x900_Schelle60_1.xob"
+     m_sStark "{18D3F2A5252B99EA}Assets/NDS_Schilder/Verfall/NDS_Verfall_Tafel_600x900_Schelle60_2.xob"
+    }
+   }
+   coords 0 2.45 -0
+   Flags 0x403 0
+  }
+ }
+}

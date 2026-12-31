@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{90B41D961BAE4B0E}PrefabsEditable/Auto/NDS_Schilder/Verkehrszeichen/E_NDS_Zeichen_220_Links.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -26,7 +26,7 @@ GenericEntity : "{2C9C3B8F540B01F1}Prefabs/NDS_Schilder/Verkehrszeichen/NDS_Zeic
     }
     SCR_BasePreviewEntry "{26DD817F1A6D7A72}" {
      m_iParentID 0
-     m_Mesh "{8C7DB2BAC1A18501}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_4500.xob"
+     m_Mesh "{2178374AD088AEA9}Assets/NDS_Schilder/Baukasten/NDS_Pfosten_76_5000.xob"
      m_Flags 0
      m_Shape MESH
      m_iPivotID ""
