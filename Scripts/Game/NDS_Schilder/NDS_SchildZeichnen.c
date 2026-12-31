@@ -21,6 +21,7 @@ class NDS_SchildZeichner
 	void Dreiecke(notnull array<float> punkte, notnull array<int> ecken, notnull Color farbe);
 	void Text(string text, float x, float y, float schrifthoehe, float breite, NDS_ESchildAusrichtung ausrichtung, float drehung, notnull Color farbe);
 	void Bild(ResourceName datei, string name, float x, float y, float breite, float hoehe, float drehung, notnull Color farbe);
+	void Abschluss();	//!< nach dem letzten Element aufrufen
 }
 
 //------------------------------------------------------------------------------------------------
@@ -41,6 +42,7 @@ class NDS_SchildTexturZeichner : NDS_SchildZeichner
 	};
 	protected static const float GROSSBUCHSTABE = 0.711;	//!< Hoehe der Grossbuchstaben im Verhaeltnis zur Schriftgroesse
 	protected static const float GAMMA = 2.2;
+	protected static const float SOCKEL = 10;	//!< Deckung des letzten, addierten Bildes, siehe Abschluss
 
 	//------------------------------------------------------------------------------------------------
 	//! Das Material liest die Schildtextur als lineare Farbe. Ohne Umrechnung wirken alle Farben blass und Gelb gruenlich.
@@ -118,6 +120,21 @@ class NDS_SchildTexturZeichner : NDS_SchildZeichner
 		FrameSlot.SetPos(bild, x * m_fEinheit / m_fStauchung, y * m_fEinheit);
 		bild.SetPivot(0.5, 0.5);
 		bild.SetRotation(drehung);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Gleicher Glanz fuer Grund, Pfeile und Schrift. Das Material liest Alpha als Rauheit; jede Flaeche zaehlt dort das Quadrat ihrer Deckung hinzu,
+	//! eine Schrift setzt es auf 0 und spiegelt dann schraeg gesehen den Himmel. Ein schwarzes, addiertes Bild laesst die Farbe stehen und hebt Alpha
+	//! ueberall um SOCKEL * SOCKEL an, die Unterschiede verschwinden darin. RoughnessScale der Schildflaeche ist darauf abgestimmt.
+	override void Abschluss()
+	{
+		ImageWidget sockel = ImageWidget.Cast(m_wFlaeche.CreateWidget(WidgetType.ImageWidgetTypeID, WidgetFlags.VISIBLE | WidgetFlags.BLEND | WidgetFlags.ADDITIVE | WidgetFlags.STRETCH, new Color(0, 0, 0, SOCKEL), 100, m_wInhalt));
+		if (!sockel)
+			return;
+
+		FrameSlot.SetAnchorMin(sockel, 0, 0);
+		FrameSlot.SetAnchorMax(sockel, 1, 1);
+		FrameSlot.SetOffsets(sockel, 0, 0, 0, 0);
 	}
 }
 

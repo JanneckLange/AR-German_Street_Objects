@@ -1,7 +1,7 @@
 MatPBRBasic {
  Color 0.8 0.8 0.8 1
  MetalnessScale 0
- RoughnessScale 0.2
+ RoughnessScale 0.002
  BCRMap "$rendertarget"
  NMOMap "{2776C74E037D80FB}Assets/NDS_Schilder/_Gemeinsam/NDS_Tafel_Welle_NMO.edds"
  NormalPower 3

@@ -560,6 +560,7 @@ class NDS_SchildFlaecheComponent : ScriptComponent
 		FrameSlot.SetSize(m_wTextur, m_fBreite / GetStauchung() * m_Zeichner.m_fEinheit, m_fHoehe * m_Zeichner.m_fEinheit);
 
 		ZeichneAlles(owner, m_Zeichner);
+		m_Zeichner.Abschluss();
 		m_wTextur.SetRenderTarget(owner);
 		return true;
 	}
