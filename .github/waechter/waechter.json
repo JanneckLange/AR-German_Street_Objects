@@ -1,0 +1,23 @@
+{
+  "mod": "NDS Schilder",
+  "repo": "JanneckLange/AR-German_Street_Objects",
+  "quellen": [
+    {
+      "name": "Arma Reforger",
+      "app": 1874880
+    },
+    {
+      "name": "Arma Reforger Server",
+      "app": 1874900
+    },
+    {
+      "name": "Arma Reforger Tools",
+      "app": 1874910
+    }
+  ],
+  "zuletztGetestet": {
+    "Arma Reforger": null,
+    "Arma Reforger Server": null,
+    "Arma Reforger Tools": null
+  }
+}
